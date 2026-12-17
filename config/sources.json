@@ -1,0 +1,54 @@
+{
+  "ai_news_rss": [
+    {
+      "name": "ITmedia AI+",
+      "url": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml"
+    },
+    {
+      "name": "Publickey",
+      "url": "https://www.publickey1.jp/atom.xml"
+    },
+    {
+      "name": "Zenn AIトピック",
+      "url": "https://zenn.dev/topics/ai/feed"
+    }
+  ],
+  "youtube_genres": [
+    {
+      "id": "ai",
+      "label": "AI活用・最新",
+      "color": "#a78bfa",
+      "channels": [
+        { "name": "いけともch", "channel_id": "UCpUQnk6MaY4o3NdgJmv10cw" },
+        { "name": "チャエン【AI研究所】", "channel_id": "UC9buL3Iph_f7AZxdzmiBL8Q" }
+      ]
+    },
+    {
+      "id": "parenting",
+      "label": "子育て",
+      "color": "#fbbf24",
+      "channels": [
+        { "name": "てぃ先生", "channel_id": "UCEip3Uo6j4d9Hgal-wdmfuw" }
+      ]
+    },
+    {
+      "id": "health",
+      "label": "健康知識",
+      "color": "#34d399",
+      "channels": [
+        { "name": "樺沢紫苑の樺チャンネル", "channel_id": "UCg1ivndxlfwB7kMJQv8HZgw" },
+        { "name": "本要約チャンネル", "channel_id": "UCEixleMT76xDzoiEb9ZA7XA" }
+      ]
+    },
+    {
+      "id": "business",
+      "label": "ビジネス・教養",
+      "color": "#38bdf8",
+      "channels": [
+        { "name": "PIVOT 公式チャンネル", "channel_id": "UC8yHePe_RgUBE-waRWy6olw" },
+        { "name": "ReHacQ−リハック−", "channel_id": "UCG_oqDSlIYEspNpd2H4zWhw" },
+        { "name": "NewsPicks", "channel_id": "UCfTnJmRQP79C4y_BMF_XrlA" }
+      ]
+    }
+  ]
+}

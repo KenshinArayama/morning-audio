@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Morning Audio | 2026/12/17(木)</title>
+  <style>
+    :root {
+      --bg-base: #0f172a;
+      --bg-surface: #1e293b;
+      --bg-elevated: #273549;
+      --text-primary: #f8fafc;
+      --text-muted: #94a3b8;
+      --accent: #f59e0b;
+      --accent-ink: #1c1917;
+      --border: #334155;
+      --danger: #ef4444;
+      --success: #10b981;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+      background-color: var(--bg-base);
+      color: var(--text-primary);
+      line-height: 1.65;
+      padding: 16px 14px 56px;
+    }
+    .container { max-width: 680px; margin: 0 auto; }
+    header { margin-bottom: 16px; }
+    .eyebrow {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.05em;
+    }
+    h1 { margin: 4px 0 4px; font-size: 1.45rem; font-weight: 800; }
+    .subtitle { margin: 0; color: var(--text-muted); font-size: 0.88rem; }
+
+    .day-tabs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 4px 0 12px;
+      margin-bottom: 8px;
+    }
+    .day-tab {
+      flex: 0 0 auto;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg-surface);
+      color: var(--text-muted);
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .day-tab.is-active {
+      background: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+    }
+    .day-note {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin: 0 0 14px;
+    }
+
+    .card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+    .radio-card { border-left: 4px solid var(--accent); }
+    .section-title {
+      font-size: 1.02rem;
+      font-weight: 700;
+      margin: 0 0 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    audio { width: 100%; margin: 6px 0 10px; }
+    .audio-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .ctrl-btn {
+      padding: 6px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      color: var(--text-primary);
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .ctrl-btn.is-active {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .audio-status {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin: 4px 0 8px;
+    }
+    .audio-status.is-error { color: #fca5a5; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 11px 16px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+    }
+    .btn:focus-visible, .ctrl-btn:focus-visible, .day-tab:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+    .btn-primary { background: var(--accent); color: var(--accent-ink); flex: 1; }
+    .btn-playlist {
+      width: 100%;
+      background: #dc2626;
+      color: #ffffff;
+      margin-bottom: 16px;
+      padding: 13px 16px;
+      font-size: 0.95rem;
+    }
+    .btn-ghost {
+      background: var(--bg-elevated);
+      color: var(--text-primary);
+      border: 1px solid var(--border);
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+    .badge-group { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .badge {
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: color-mix(in srgb, var(--badge-color) 16%, transparent);
+      color: var(--badge-color);
+      border: 1px solid color-mix(in srgb, var(--badge-color) 38%, transparent);
+    }
+    .duration-badge {
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--bg-elevated);
+      color: var(--text-primary);
+      border: 1px solid var(--border);
+    }
+    .meta { font-size: 0.78rem; color: var(--text-muted); }
+    .video-title { margin: 0 0 6px; font-size: 1rem; line-height: 1.45; }
+    .video-desc { margin: 0 0 12px; font-size: 0.84rem; color: var(--text-muted); }
+    .card-actions { display: flex; gap: 8px; }
+    .video-card.is-done { opacity: 0.45; }
+
+    .news-list { list-style: none; padding: 0; margin: 10px 0 0; font-size: 0.84rem; }
+    .news-list li { padding: 7px 0; border-top: 1px solid var(--border); }
+    .news-source { color: var(--accent); font-weight: 700; margin-right: 6px; }
+    .news-list a { color: var(--text-primary); text-decoration: none; }
+    .news-list a:hover { text-decoration: underline; }
+    details summary { cursor: pointer; color: var(--text-muted); font-size: 0.84rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="eyebrow" id="currentDateLabel">2026/12/17(木)</div>
+      <h1>🎧 ケンシン専用・朝の耳学問</h1>
+      <p class="subtitle">通勤25分・Braveバックグラウンド再生対応</p>
+    </header>
+
+    <nav class="day-tabs" id="dayTabs" aria-label="配信日切り替え"></nav>
+    <p class="day-note" id="dayNote"></p>
+
+    <main>
+      <section class="card radio-card" aria-labelledby="radioHeading">
+        <h2 class="section-title" id="radioHeading">
+          <span>📻 パート1：AI最新情報ラジオ</span>
+          <span class="meta" id="turnCountLabel">9ターン</span>
+        </h2>
+        <audio id="radioPlayer" controls preload="metadata" src="audio/2026-12-17.mp3"></audio>
+        <div class="audio-controls">
+          <button class="ctrl-btn" type="button" onclick="seekAudio(-15)">↺ 15秒戻す</button>
+          <button class="ctrl-btn" type="button" onclick="seekAudio(15)">15秒進める ↻</button>
+          <button class="ctrl-btn speed-btn is-active" type="button" onclick="setSpeed(1.0, this)">1.0x</button>
+          <button class="ctrl-btn speed-btn" type="button" onclick="setSpeed(1.25, this)">1.25x</button>
+          <button class="ctrl-btn speed-btn" type="button" onclick="setSpeed(1.5, this)">1.5x</button>
+        </div>
+        <div class="audio-status" id="audioStatus"></div>
+        <details>
+          <summary id="newsSummaryLabel">今日のラジオで扱ったAIニュース一覧（5件）</summary>
+          <ul class="news-list" id="newsList"></ul>
+        </details>
+      </section>
+
+      <section aria-labelledby="youtubeHeading">
+        <h2 class="section-title" id="youtubeHeading">
+          <span>🎬 パート2：厳選YouTube</span>
+          <span class="meta" id="videoCountLabel">5本</span>
+        </h2>
+        <a class="btn btn-playlist" id="playlistBtn" href="#" target="_blank" rel="noopener">
+          ▶ 厳選動画をまとめて連続再生
+        </a>
+        <div id="videoList"></div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const ARCHIVE_DATA = [{"dateKey":"2026-12-17","dateStr":"2026/12/17(木)","audioSrc":"audio/2026-12-17.mp3","newsList":[{"source":"ITmedia AI+","title":"「AIエージェント」の自律行動、その責任は誰が持つ？ 権限設計と管理のポイント【無料資料】","link":"https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news032.html","summary":"AIエージェントに社内システムやデータへのアクセスを許可する場合、どこまで権限を渡せばよいのか。想定外の動作が起きた際の責任は誰が負うのか。こうした検討のポイントをまとめた資料を紹介する。"},{"source":"ITmedia AI+","title":"AIエージェント開発の遅れ、原因は「構築の難しさ」じゃなかった Anthropicが指摘する“真の元凶”","link":"https://www.itmedia.co.jp/enterprise/articles/2612/17/news011.html","summary":"企業のAIエージェント開発が遅れるとき、エージェント自体の構築の難しさが原因になることは少ないとAnthropicはみている。同社で顧客の導入を支援するエンジニア15人のうち14人が、同じ問題を挙げた。"},{"source":"Publickey","title":"GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開","link":"https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html","summary":"GitHubは、プルリクエストの理解を助けるために画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビューとして公開しました。 Pull requests now include an A..."},{"source":"Publickey","title":"HashiCorpの「HCP Terraform」、サービス停止からようやく回復。提供ソフトウェアについても問題ないと","link":"https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html","summary":"IBM傘下のHashiCorpは、12月8日から発生していた社内システムやクラウドサービスへの外部からの侵入の疑いについて調査と検証が完了したとし、クラウドサービスおよびソフトウェアの提供について再開したことを明らかにしました。 Hashi..."},{"source":"Zenn AIトピック","title":"[EXE] AIは見つける係、コードで書いたテストは守る係：Playwrightとe2eで同じテストを試した記録","link":"https://zenn.dev/tsukimi_soba/articles/exe-e2e-playwright-ai-testing","summary":"e2eというライブラリが気になったため、Playwrightとの違いを知るために同じテストをそれぞれで作成してみました。 実施してみてわかったこととして、アウトプットが一意に定まるテストはPlaywrightもe2eも同様に実施可能でした。 e2eは通常のテストに加え、エージェン"}],"videos":[{"videoId":"1mBRDGri4Ew","title":"【太田上田の神回に学ぶ】過去データ全部入れてもAI漫才がダメだった理由と、仕事で限界を超える3つの方法","url":"https://www.youtube.com/watch?v=1mBRDGri4Ew","published":"2026-12-14T11:00:39+00:00","description":"▼新刊：自分の強みを120％引き出すAI仕事術 リバースナレッジ https://link.amazon/B0beqJKgo ▼新刊（10月発売）ひとりビジネスのためのAIエージェント活用術 https://link.amazon/B0cU","channelName":"いけともch","genreId":"ai","genreLabel":"AI活用・最新","genreColor":"#a78bfa","durationSec":1875,"durationText":"31:15"},{"videoId":"qkvzLzMpYII","title":"子どもの習い事って必要？英語教育は早い方がいいって本当？の答え","url":"https://www.youtube.com/watch?v=qkvzLzMpYII","published":"2025-03-31T11:56:13+00:00","description":"プロモーション：株式会社サンリオ 4月から本格的に動画更新することが決定したので、ぜひお楽しみに！！ 新年度から皆さんのお悩みに答えていきます！ 【今回の目次】 0:00 今日のテーマ発表 0:20 習い事って必要？ 2:29 英語教育につ","channelName":"てぃ先生","genreId":"parenting","genreLabel":"子育て","genreColor":"#fbbf24","durationSec":507,"durationText":"8:27"},{"videoId":"n5Y94LyjMLA","title":"まさかの逆ギレ逆質問 小泉大臣無能会見大炎上","url":"https://www.youtube.com/watch?v=n5Y94LyjMLA","published":"2026-12-15T22:49:37+00:00","description":"#小泉進次郎 #政治 #かばさわ洋平 小泉大臣無能会見大炎上について ★本を出版しました！ 『声を上げれば政治は動く』 44歳トップ当選！日本共産党千葉市議会議員の奮闘記 咢堂ブックオブザイヤー2024を受賞 https://amzn.as","channelName":"樺沢紫苑の樺チャンネル","genreId":"health","genreLabel":"健康知識","genreColor":"#34d399","durationSec":844,"durationText":"14:04"},{"videoId":"6bI88_UFziY","title":"元ゴールドマン・サックスたちが贈る年末特別企画 「意識が高いクリスマスパーティー」今年一番の学びは？/前編【土居明莉×田中渓】/MONEY&MATE（マネーメイト）","url":"https://www.youtube.com/watch?v=6bI88_UFziY","published":"2026-12-17T10:00:17+00:00","description":"番組のフル視聴はこちらから https://npx.me/s/33Y3S9Uc 10日間無料トライアル実施中 https://s.npx.me/ySXyEJt8 _____ 元ゴールドマン・サックスの先輩・後輩でありながら、MONEY&MA","channelName":"NewsPicks","genreId":"business","genreLabel":"ビジネス・教養","genreColor":"#38bdf8","durationSec":922,"durationText":"15:22"},{"videoId":"rXnERJDHy4c","title":"【世界秩序は崩壊したのか？】米国の弱体化と中露の台頭／WHO脱退とICC敵視／新興国が握る新ルール3要件／国際秩序を支える力・制度・規範／ウクライナ侵攻とイラン攻撃／次の秩序を作る3つの条件","url":"https://www.youtube.com/watch?v=rXnERJDHy4c","published":"2026-12-17T09:01:12+00:00","description":"国際情勢・地政学の最前線を全10回で網羅的に学ぶ「戦争と平和を読み解く」。中国、ロシア、サイバー空間、アジアの安全保障。国際情勢の変化は、いまやビジネスや投資の判断に直結するテーマとなった今。国際政治のニュースを理解するための基礎を、慶應義","channelName":"PIVOT 公式チャンネル","genreId":"business","genreLabel":"ビジネス・教養","genreColor":"#38bdf8","durationSec":1152,"durationText":"19:12"}],"scriptTurnCount":9}];
+    const DONE_KEY = "morning_audio_done_ids";
+    let activeIndex = 0;
+
+    function esc(str = "") {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function getDoneIds() {
+      try { return JSON.parse(localStorage.getItem(DONE_KEY) || "[]"); }
+      catch { return []; }
+    }
+
+    function toggleDone(id) {
+      const done = new Set(getDoneIds());
+      if (done.has(id)) done.delete(id);
+      else done.add(id);
+      localStorage.setItem(DONE_KEY, JSON.stringify([...done]));
+      syncDoneUI();
+    }
+
+    function syncDoneUI() {
+      const done = new Set(getDoneIds());
+      document.querySelectorAll(".video-card").forEach((el) => {
+        const id = el.dataset.videoId;
+        const btn = el.querySelector(".mark-done");
+        if (done.has(id)) {
+          el.classList.add("is-done");
+          if (btn) btn.textContent = "✓ 視聴済み";
+        } else {
+          el.classList.remove("is-done");
+          if (btn) btn.textContent = "✓ 聞いた";
+        }
+      });
+    }
+
+    function seekAudio(delta) {
+      const player = document.getElementById("radioPlayer");
+      if (!player) return;
+      player.currentTime = Math.max(0, (player.currentTime || 0) + delta);
+    }
+
+    function setSpeed(rate, btn) {
+      const player = document.getElementById("radioPlayer");
+      if (player) player.playbackRate = rate;
+      document.querySelectorAll(".speed-btn").forEach((b) => b.classList.remove("is-active"));
+      if (btn) btn.classList.add("is-active");
+    }
+
+    function renderDayTabs() {
+      const tabsEl = document.getElementById("dayTabs");
+      const noteEl = document.getElementById("dayNote");
+      tabsEl.innerHTML = ARCHIVE_DATA.map((day, idx) => {
+        const label = idx === 0 ? `今日 (${day.dateStr.slice(5)})` : idx === 1 ? `前日 (${day.dateStr.slice(5)})` : day.dateStr.slice(5);
+        return `<button class="day-tab ${idx === activeIndex ? "is-active" : ""}" type="button" onclick="selectDay(${idx})">${esc(label)}</button>`;
+      }).join("");
+      noteEl.textContent = ARCHIVE_DATA.length <= 1
+        ? "※ 前日分のリストは、明朝の自動更新からこのタブに自動で追加されます。"
+        : "";
+    }
+
+    function selectDay(idx) {
+      activeIndex = idx;
+      const day = ARCHIVE_DATA[idx];
+      if (!day) return;
+
+      document.getElementById("currentDateLabel").textContent = day.dateStr;
+      document.getElementById("turnCountLabel").textContent = `${day.scriptTurnCount}ターン`;
+      document.getElementById("videoCountLabel").textContent = `${day.videos.length}本`;
+      document.getElementById("newsSummaryLabel").textContent = `この日のラジオで扱ったAIニュース一覧（${day.newsList.length}件）`;
+
+      const player = document.getElementById("radioPlayer");
+      const statusEl = document.getElementById("audioStatus");
+      statusEl.textContent = "";
+      statusEl.classList.remove("is-error");
+      player.src = day.audioSrc;
+      player.load();
+
+      document.getElementById("newsList").innerHTML = day.newsList.map((n) => `
+        <li>
+          <span class="news-source">${esc(n.source)}</span>
+          <a href="${esc(n.link || "#")}" target="_blank" rel="noopener">${esc(n.title)}</a>
+        </li>
+      `).join("");
+
+      const videoIds = day.videos.map((v) => v.videoId).join(",");
+      const playlistBtn = document.getElementById("playlistBtn");
+      playlistBtn.href = videoIds ? `https://www.youtube.com/watch_videos?video_ids=${videoIds}` : "https://www.youtube.com";
+      playlistBtn.textContent = `▶ 厳選${day.videos.length}本をまとめて連続再生`;
+
+      document.getElementById("videoList").innerHTML = day.videos.map((v) => {
+        const pubDate = v.published ? v.published.slice(0, 10) : "";
+        const durationBadge = v.durationText ? `<span class="duration-badge">⏱ ${esc(v.durationText)}</span>` : "";
+        return `
+          <article class="card video-card" data-video-id="${esc(v.videoId)}">
+            <div class="card-top">
+              <div class="badge-group">
+                <span class="badge" style="--badge-color: ${esc(v.genreColor)}">${esc(v.genreLabel)}</span>
+                ${durationBadge}
+              </div>
+              <span class="meta">${esc(v.channelName)} ・ ${esc(pubDate)}</span>
+            </div>
+            <h3 class="video-title">${esc(v.title)}</h3>
+            ${v.description ? `<p class="video-desc">${esc(v.description)}...</p>` : ""}
+            <div class="card-actions">
+              <a class="btn btn-primary" href="${esc(v.url)}" target="_blank" rel="noopener">▶ YouTubeで聴く</a>
+              <button class="btn btn-ghost mark-done" type="button" onclick="toggleDone('${esc(v.videoId)}')">✓ 聞いた</button>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      renderDayTabs();
+      syncDoneUI();
+    }
+
+    const radioPlayer = document.getElementById("radioPlayer");
+    radioPlayer.addEventListener("error", () => {
+      const statusEl = document.getElementById("audioStatus");
+      statusEl.textContent = "音声の読み込みに失敗しました（ファイル未生成またはブラウザの再生制限の可能性があります）。";
+      statusEl.classList.add("is-error");
+    });
+
+    selectDay(0);
+  </script>
+</body>
+</html>
