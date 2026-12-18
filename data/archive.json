@@ -1,5 +1,110 @@
 [
   {
+    "dateKey": "2026-12-18",
+    "dateStr": "2026/12/18(金)",
+    "audioSrc": "audio/2026-12-18.mp3",
+    "newsList": [
+      {
+        "source": "ITmedia AI+",
+        "title": "JEITA、2030年デジタル市場12.1兆ドル予測も AI投資は「5年スパンで注視」",
+        "link": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news057.html",
+        "summary": "JEITAは記者会見を開催し、フィジカルAIや業界横断のデータ連携、AI投資の持続性とルールづくりについて説明した。世界生産見通しを刷新した「デジタル経済調査レポート」も初公表した。"
+      },
+      {
+        "source": "ITmedia AI+",
+        "title": "三菱電機はなぜAIマネジメントの国際規格「ISO/IEC 42001」認証を取得したのか",
+        "link": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news063.html",
+        "summary": "三菱電機は2026年10月にグループのAI活用を支える「AIエージェント基盤」について、AIマネジメントシステム（以下、AIMS）に関する国際規格「ISO/IEC 42001」の認証を取得した。なぜ三菱電機は、製造業の中でも先行して「ISO/IEC 42001」の認証取得に取り組"
+      },
+      {
+        "source": "Publickey",
+        "title": "WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ",
+        "link": "https://www.publickey1.jp/blog/26/webrailwayweb.html",
+        "summary": "Webアプリケーションのホスティングサービスを提供しているRailwayは、無料で静的Webサイトのホスティングを提供する新サービス「Railway Websites」を発表しました。 Introducing Railway Website..."
+      },
+      {
+        "source": "Publickey",
+        "title": "GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開",
+        "link": "https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html",
+        "summary": "GitHubは、プルリクエストの理解を助けるために画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビューとして公開しました。 Pull requests now include an A..."
+      },
+      {
+        "source": "Zenn AIトピック",
+        "title": "AIにX投稿文を書かせると文字数で事故る理由と、検算スキル無料配布",
+        "link": "https://zenn.dev/studiomantix/articles/43dcb2cf606b10",
+        "summary": "AIエージェントにXの投稿文を書かせて、「140字以内に収めました」と言われたのに、投稿画面で弾かれたことはありませんか。 原因は数え方です。Xの上限は「280文字」ではなく、加重カウント280。日本語は1字で2カウント使います。つまり日本語だけなら140字が上限で、ここまでは知"
+      }
+    ],
+    "videos": [
+      {
+        "videoId": "1mBRDGri4Ew",
+        "title": "【太田上田の神回に学ぶ】過去データ全部入れてもAI漫才がダメだった理由と、仕事で限界を超える3つの方法",
+        "url": "https://www.youtube.com/watch?v=1mBRDGri4Ew",
+        "published": "2026-12-14T11:00:39+00:00",
+        "description": "▼新刊：自分の強みを120％引き出すAI仕事術 リバースナレッジ https://link.amazon/B0beqJKgo ▼新刊（10月発売）ひとりビジネスのためのAIエージェント活用術 https://link.amazon/B0cU",
+        "channelName": "いけともch",
+        "genreId": "ai",
+        "genreLabel": "AI活用・最新",
+        "genreColor": "#a78bfa",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "qkvzLzMpYII",
+        "title": "子どもの習い事って必要？英語教育は早い方がいいって本当？の答え",
+        "url": "https://www.youtube.com/watch?v=qkvzLzMpYII",
+        "published": "2025-03-31T11:56:13+00:00",
+        "description": "プロモーション：株式会社サンリオ 4月から本格的に動画更新することが決定したので、ぜひお楽しみに！！ 新年度から皆さんのお悩みに答えていきます！ 【今回の目次】 0:00 今日のテーマ発表 0:20 習い事って必要？ 2:29 英語教育につ",
+        "channelName": "てぃ先生",
+        "genreId": "parenting",
+        "genreLabel": "子育て",
+        "genreColor": "#fbbf24",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "n5Y94LyjMLA",
+        "title": "まさかの逆ギレ逆質問 小泉大臣無能会見大炎上",
+        "url": "https://www.youtube.com/watch?v=n5Y94LyjMLA",
+        "published": "2026-12-15T22:49:37+00:00",
+        "description": "#小泉進次郎 #政治 #かばさわ洋平 小泉大臣無能会見大炎上について ★本を出版しました！ 『声を上げれば政治は動く』 44歳トップ当選！日本共産党千葉市議会議員の奮闘記 咢堂ブックオブザイヤー2024を受賞 https://amzn.as",
+        "channelName": "樺沢紫苑の樺チャンネル",
+        "genreId": "health",
+        "genreLabel": "健康知識",
+        "genreColor": "#34d399",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "B-clErbA_p4",
+        "title": "【速報解説・米中首脳会談】2027年、米中関係は荒れる／日本・台湾言及は中国の認知戦？騒ぐほど思う壺／1月期限の関税休戦は延長か／米議会vsトランプ政権の半導体・台湾攻防／次回会談未定の懸念",
+        "url": "https://www.youtube.com/watch?v=B-clErbA_p4",
+        "published": "2026-12-17T23:00:22+00:00",
+        "description": "収録日12月17日15:30 ━━━━━━━━━━━━━━━━━━━ ▼プロフィール登録はコチラ▼ https://pivotmedia.co.jp/app/profile ▼登録者限定コンテンツとは▼ PIVOTのWebサイトもしくはアプ",
+        "channelName": "PIVOT 公式チャンネル",
+        "genreId": "business",
+        "genreLabel": "ビジネス・教養",
+        "genreColor": "#38bdf8",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "lvP1SmEl-pk",
+        "title": "【今、住宅市場で何が起きているのか？大和ハウスが全国展開を見直す理由】新築戸建ては62年ぶりの低水準／建築コストと変動金利の上昇／新築から中古へ／自動運転とリタイア後の家／ストック事業の比率が拡大",
+        "url": "https://www.youtube.com/watch?v=lvP1SmEl-pk",
+        "published": "2026-12-17T22:00:34+00:00",
+        "description": "━━━━━━━━━━━━━━━━━━━ ▼プロフィール登録はコチラ▼ https://pivotmedia.co.jp/app/profile ▼登録者限定コンテンツとは▼ PIVOTのWebサイトもしくはアプリから、会員情報登録＋プロフィ",
+        "channelName": "PIVOT 公式チャンネル",
+        "genreId": "business",
+        "genreLabel": "ビジネス・教養",
+        "genreColor": "#38bdf8",
+        "durationSec": null,
+        "durationText": "時間不明"
+      }
+    ],
+    "scriptTurnCount": 9
+  },
+  {
     "dateKey": "2026-12-17",
     "dateStr": "2026/12/17(木)",
     "audioSrc": "audio/2026-12-17.mp3",
