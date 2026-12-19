@@ -1,5 +1,110 @@
 [
   {
+    "dateKey": "2026-12-20",
+    "dateStr": "2026/12/20(日)",
+    "audioSrc": "audio/2026-12-20.mp3",
+    "newsList": [
+      {
+        "source": "ITmedia AI+",
+        "title": "Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え",
+        "link": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+        "summary": "Google DeepMindでAIの内部動作解明チームを率いてきたニール・ナンダ氏が退社を発表した。AIの高度化に安全性研究や推論過程の監視が追い付かなくなっていると指摘し、「AI版チェルノブイリ」を防ぐため業界全体の開発ペース減速を訴えた。今後はAIリスク評価の非営利組織ME"
+      },
+      {
+        "source": "ITmedia AI+",
+        "title": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
+        "link": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+        "summary": "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した。一方、社内研究用モデルは対象外とする。安全確保や開発ペース抑制を理由とするが、業界関係者や米政府側からは反競争的だとして集中化を懸念する"
+      },
+      {
+        "source": "Publickey",
+        "title": "WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ",
+        "link": "https://www.publickey1.jp/blog/26/webrailwayweb.html",
+        "summary": "Webアプリケーションのホスティングサービスを提供しているRailwayは、無料で静的Webサイトのホスティングを提供する新サービス「Railway Websites」を発表しました。 Introducing Railway Website..."
+      },
+      {
+        "source": "Publickey",
+        "title": "GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開",
+        "link": "https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html",
+        "summary": "GitHubは、プルリクエストの理解を助けるために画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビューとして公開しました。 Pull requests now include an A..."
+      },
+      {
+        "source": "Zenn AIトピック",
+        "title": "台本もブログも読書メモもまず喋って作る，音声入力を一年使って固まった型",
+        "link": "https://zenn.dev/kkeeth/articles/voice-dump-workflow-2026",
+        "summary": "こんにちは．今年は近年でも稀に見るくらいカップ麺を食べた年だったなぁと振り返っている Keeth こと桑原です．こう書くとむっちゃ食べたように見えますが，基本的に食べませんので年間通して10回も食べていないです．が，なんか今年はブレーキが外れて今年は二桁食べた気がします（UFO "
+      }
+    ],
+    "videos": [
+      {
+        "videoId": "A6o0niy6l0Q",
+        "title": "【完全入門】ローカルAIの教科書｜仕組み・始め方・モデル選び・自社AIまで徹底解説",
+        "url": "https://www.youtube.com/watch?v=A6o0niy6l0Q",
+        "published": "2026-12-19T06:00:09+00:00",
+        "description": "▼AI活用コミュニティ「フロンティア・リーダーズ」 AIを使い倒す仲間と実践・議論するコミュニティです（第2期の応募締切：12月19日（土）23:59／以降は第3期以降の案内をご覧ください）。 https://leaders.worksty",
+        "channelName": "いけともch",
+        "genreId": "ai",
+        "genreLabel": "AI活用・最新",
+        "genreColor": "#a78bfa",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "qkvzLzMpYII",
+        "title": "子どもの習い事って必要？英語教育は早い方がいいって本当？の答え",
+        "url": "https://www.youtube.com/watch?v=qkvzLzMpYII",
+        "published": "2025-03-31T11:56:13+00:00",
+        "description": "プロモーション：株式会社サンリオ 4月から本格的に動画更新することが決定したので、ぜひお楽しみに！！ 新年度から皆さんのお悩みに答えていきます！ 【今回の目次】 0:00 今日のテーマ発表 0:20 習い事って必要？ 2:29 英語教育につ",
+        "channelName": "てぃ先生",
+        "genreId": "parenting",
+        "genreLabel": "子育て",
+        "genreColor": "#fbbf24",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "IOg7Frb5ZaY",
+        "title": "高市首相「まあ」発言批判殺到 G20顔なし写真アップされる",
+        "url": "https://www.youtube.com/watch?v=IOg7Frb5ZaY",
+        "published": "2026-12-19T11:04:32+00:00",
+        "description": "#高市首相 #政治 #日本共産党 高市首相自衛隊員死亡事案の発言とG20について ★本を出版しました！ 『声を上げれば政治は動く』 44歳トップ当選！日本共産党千葉市議会議員の奮闘記 咢堂ブックオブザイヤー2024を受賞 https://a",
+        "channelName": "樺沢紫苑の樺チャンネル",
+        "genreId": "health",
+        "genreLabel": "健康知識",
+        "genreColor": "#34d399",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "E5t609a95jA",
+        "title": "【ユニコーン上場の末路。儲かるのは一部の関係者だけ】ユニコーンには意味がない／一般の人が不利／管理報酬目当てのVC／CVCへの疑問／７割は小粒のまま／「上場後の倍率」を数えよ／３つの打ち手",
+        "url": "https://www.youtube.com/watch?v=E5t609a95jA",
+        "published": "2026-12-19T23:00:28+00:00",
+        "description": "━━━━━━━━━━━━━━━━━━━━ ▼【通勤・移動中に聴く】PIVOTアプリが便利 ・バックグラウンド再生（画面を閉じても聴ける） ・ダウンロード機能（オフラインで再生） ・音声再生（耳だけで学べる） すべて無料｜ダウンロードはこちら",
+        "channelName": "PIVOT 公式チャンネル",
+        "genreId": "business",
+        "genreLabel": "ビジネス・教養",
+        "genreColor": "#38bdf8",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "ii9KZBBBlTE",
+        "title": "【高橋弘樹vsひろゆき】日銀が利上げ！住宅ローンどうなる？【ReHacQ生配信】",
+        "url": "https://www.youtube.com/watch?v=ii9KZBBBlTE",
+        "published": "2026-12-19T17:28:55+00:00",
+        "description": "新たな視点で経済・社会を見つめ直すビジネス動画メディア「ReHacQ」！ 今回は、ひろゆきさんにお越しいただき、 視聴者の皆様の質問に答える生配信を行いたいと思います。 出演者：ひろゆき 高橋弘樹 ●ReHacQアプリ 登録お願いします！ ",
+        "channelName": "ReHacQ−リハック−",
+        "genreId": "business",
+        "genreLabel": "ビジネス・教養",
+        "genreColor": "#38bdf8",
+        "durationSec": null,
+        "durationText": "時間不明"
+      }
+    ],
+    "scriptTurnCount": 9
+  },
+  {
     "dateKey": "2026-12-19",
     "dateStr": "2026/12/19(土)",
     "audioSrc": "audio/2026-12-19.mp3",
