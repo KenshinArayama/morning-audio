@@ -74,6 +74,35 @@ async function fetchVideoDurationSec(videoId) {
   }
 }
 
+function cleanRssSummary(rawText = "", maxLen = 220) {
+  let text = decodeXmlEntities(rawText);
+  if (!text) return "";
+
+  // 末尾が句点なしで切れている場合や「...」「…」以降の断片を落とす
+  const lastEndIdx = Math.max(text.lastIndexOf("。"), text.lastIndexOf("！"), text.lastIndexOf("？"));
+  if (lastEndIdx !== -1) {
+    text = text.slice(0, lastEndIdx + 1);
+  }
+
+  // 三点リーダーや連続ドットを整理（音声で「てんてん」と読まれるのを防ぐ）
+  text = text.replace(/\s*(\.{2,}|…+)\s*$/g, "").replace(/\s*(\.{2,}|…+)\s*/g, " ").trim();
+
+  // 上限文字数を超える場合は、必ず文末（。！？）で区切る
+  if (text.length > maxLen) {
+    const sliced = text.slice(0, maxLen);
+    const cutIdx = Math.max(sliced.lastIndexOf("。"), sliced.lastIndexOf("！"), sliced.lastIndexOf("？"));
+    if (cutIdx === -1) return "";
+    text = sliced.slice(0, cutIdx + 1);
+  }
+
+  // 完結していない断片は音声で途切れるため空にする
+  if (!/[。！？]$/.test(text)) {
+    return "";
+  }
+
+  return text;
+}
+
 function parseRssItems(xml, sourceName) {
   const items = [];
   const itemMatches = xml.match(/<(item|entry)\b[\s\S]*?<\/\1>/gi) || [];
@@ -88,7 +117,7 @@ function parseRssItems(xml, sourceName) {
       block.match(/<content[^>]*>([\s\S]*?)<\/content>/i);
     const title = decodeXmlEntities(titleMatch?.[1] || "");
     const link = decodeXmlEntities(linkMatch?.[1] || "");
-    const summary = decodeXmlEntities(descMatch?.[1] || "").slice(0, 140);
+    const summary = cleanRssSummary(descMatch?.[1] || "");
     if (title) {
       items.push({ source: sourceName, title, link, summary });
     }

@@ -8,31 +8,31 @@
         "source": "ITmedia AI+",
         "title": "Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え",
         "link": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
-        "summary": "Google DeepMindでAIの内部動作解明チームを率いてきたニール・ナンダ氏が退社を発表した。AIの高度化に安全性研究や推論過程の監視が追い付かなくなっていると指摘し、「AI版チェルノブイリ」を防ぐため業界全体の開発ペース減速を訴えた。今後はAIリスク評価の非営利組織ME"
+        "summary": "Google DeepMindでAIの内部動作解明チームを率いてきたニール・ナンダ氏が退社を発表した。AIの高度化に安全性研究や推論過程の監視が追い付かなくなっていると指摘し、「AI版チェルノブイリ」を防ぐため業界全体の開発ペース減速を訴えた。今後はAIリスク評価の非営利組織METRに参加する。"
       },
       {
         "source": "ITmedia AI+",
         "title": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
         "link": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
-        "summary": "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した。一方、社内研究用モデルは対象外とする。安全確保や開発ペース抑制を理由とするが、業界関係者や米政府側からは反競争的だとして集中化を懸念する"
+        "summary": "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した。一方、社内研究用モデルは対象外とする。安全確保や開発ペース抑制を理由とするが、業界関係者や米政府側からは反競争的だとして集中化を懸念する批判が出ている。"
       },
       {
         "source": "Publickey",
         "title": "WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ",
         "link": "https://www.publickey1.jp/blog/26/webrailwayweb.html",
-        "summary": "Webアプリケーションのホスティングサービスを提供しているRailwayは、無料で静的Webサイトのホスティングを提供する新サービス「Railway Websites」を発表しました。 Introducing Railway Website..."
+        "summary": "Webアプリケーションのホスティングサービスを提供しているRailwayは、無料で静的Webサイトのホスティングを提供する新サービス「Railway Websites」を発表しました。"
       },
       {
         "source": "Publickey",
         "title": "GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開",
         "link": "https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html",
-        "summary": "GitHubは、プルリクエストの理解を助けるために画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビューとして公開しました。 Pull requests now include an A..."
+        "summary": "GitHubは、プルリクエストの理解を助けるために画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビューとして公開しました。"
       },
       {
         "source": "Zenn AIトピック",
         "title": "ChatGPTに『いい感じにまとめて』と頼むと失敗する理由。直し方3例",
         "link": "https://zenn.dev/fmradio63/articles/db66c841921774",
-        "summary": "AIに「いい感じにまとめて」と頼んで、返ってきた文章がなんとなく違う。長すぎる、要点がずれている、自分の言葉じゃなくなっている。 原因はだいたい、指示の中に判断材料が入っていないことです。誰向けか、何のためか、どんな形か、守る条件は何か。この4つが無いと、AIは平均的な答えを返す"
+        "summary": "AIに「いい感じにまとめて」と頼んで、返ってきた文章がなんとなく違う。長すぎる、要点がずれている、自分の言葉じゃなくなっている。 原因はだいたい、指示の中に判断材料が入っていないことです。誰向けか、何のためか、どんな形か、守る条件は何か。この4つが無いと、AIは平均的な答えを返すしかありません。 よくある失敗指示を3つ、直し方とセットで紹介します。"
       }
     ],
     "videos": [
@@ -63,17 +63,17 @@
         "durationText": "8:27"
       },
       {
-        "videoId": "u2ZvgR9DhtE",
-        "title": "【面白すぎて異常な本】「読み終えてもまだ興奮する！久々にヤバい本見つけた！科学が認めた！ 引き寄せの法則 超大全」を世界一わかりやすく要約してみた【本要約】",
-        "url": "https://www.youtube.com/watch?v=u2ZvgR9DhtE",
-        "published": "2026-12-20T09:00:36+00:00",
-        "description": "▼Amazonの購入はこちら👉👉https://link.amazon/B0gOwydIf ▼楽天の購入はこちら👉👉https://a.r10.to/he8VOX ▼【目次】 0:00 ご挨拶・導入 1:29 本日のお品書き 1:5",
-        "channelName": "本要約チャンネル",
+        "videoId": "OsCV5pn2lcY",
+        "title": "失恋を乗り越えるには、失恋を味わえ！【精神科医・樺沢紫苑】",
+        "url": "https://www.youtube.com/watch?v=OsCV5pn2lcY",
+        "published": "2026-12-20T11:00:13+00:00",
+        "description": "読者が選ぶビジネス書グランプリ２０２７。【イノベーション部門】『知性大全』に投票をお願いします。 https://business-book.jp 樺沢紫苑の新刊『知性大全 AI時代に不可欠な力』 https://www.amazon.co",
+        "channelName": "樺沢紫苑の樺チャンネル",
         "genreId": "health",
         "genreLabel": "健康知識",
         "genreColor": "#34d399",
-        "durationSec": 2258,
-        "durationText": "37:38"
+        "durationSec": 1090,
+        "durationText": "18:10"
       },
       {
         "videoId": "1wtUBaXi-Lc",
