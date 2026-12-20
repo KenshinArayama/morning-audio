@@ -240,17 +240,12 @@ function buildFallbackRadioScript(newsList) {
     newsList.slice(0, 4).forEach((item, idx) => {
       lines.push({
         speaker: "nanami",
-        text: `${idx + 1}つ目のトピックは、${item.source}からのニュースです。「${item.title}」。`,
+        text: `${idx + 1}つ目、${item.source}より。「${item.title}」。`,
       });
       if (item.summary) {
         lines.push({
           speaker: "keita",
-          text: `要点をひとことで言うと、${item.summary}、という動きですね。日々の業務や情報収集のヒントになりそうです。`,
-        });
-      } else {
-        lines.push({
-          speaker: "keita",
-          text: "最新のトレンドを押さえるうえでチェックしておきたい話題ですね。",
+          text: item.summary,
         });
       }
     });

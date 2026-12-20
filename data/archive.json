@@ -30,24 +30,24 @@
       },
       {
         "source": "Zenn AIトピック",
-        "title": "台本もブログも読書メモもまず喋って作る，音声入力を一年使って固まった型",
-        "link": "https://zenn.dev/kkeeth/articles/voice-dump-workflow-2026",
-        "summary": "こんにちは．今年は近年でも稀に見るくらいカップ麺を食べた年だったなぁと振り返っている Keeth こと桑原です．こう書くとむっちゃ食べたように見えますが，基本的に食べませんので年間通して10回も食べていないです．が，なんか今年はブレーキが外れて今年は二桁食べた気がします（UFO "
+        "title": "ChatGPTに『いい感じにまとめて』と頼むと失敗する理由。直し方3例",
+        "link": "https://zenn.dev/fmradio63/articles/db66c841921774",
+        "summary": "AIに「いい感じにまとめて」と頼んで、返ってきた文章がなんとなく違う。長すぎる、要点がずれている、自分の言葉じゃなくなっている。 原因はだいたい、指示の中に判断材料が入っていないことです。誰向けか、何のためか、どんな形か、守る条件は何か。この4つが無いと、AIは平均的な答えを返す"
       }
     ],
     "videos": [
       {
-        "videoId": "A6o0niy6l0Q",
-        "title": "【完全入門】ローカルAIの教科書｜仕組み・始め方・モデル選び・自社AIまで徹底解説",
-        "url": "https://www.youtube.com/watch?v=A6o0niy6l0Q",
-        "published": "2026-12-19T06:00:09+00:00",
-        "description": "▼AI活用コミュニティ「フロンティア・リーダーズ」 AIを使い倒す仲間と実践・議論するコミュニティです（第2期の応募締切：12月19日（土）23:59／以降は第3期以降の案内をご覧ください）。 https://leaders.worksty",
+        "videoId": "CMIESjcIzbI",
+        "title": "注目AIニュース21選～AI100体体制で10倍速＆エージェンティック企業へ、OpenAI「Skydive」、GPT＆Gemini映像会話、Claudeウィジェット",
+        "url": "https://www.youtube.com/watch?v=CMIESjcIzbI",
+        "published": "2026-12-20T06:00:16+00:00",
+        "description": "▼新刊：Claude 最強のAI自動化術 https://amzn.to/4eTUVG1 ▼新刊（10月発売）ひとりビジネスのためのAIエージェント活用術 https://link.amazon/B0cUYGSIe ▼新刊（10月発売）Ge",
         "channelName": "いけともch",
         "genreId": "ai",
         "genreLabel": "AI活用・最新",
         "genreColor": "#a78bfa",
-        "durationSec": null,
-        "durationText": "時間不明"
+        "durationSec": 4756,
+        "durationText": "1:19:16"
       },
       {
         "videoId": "qkvzLzMpYII",
@@ -59,47 +59,47 @@
         "genreId": "parenting",
         "genreLabel": "子育て",
         "genreColor": "#fbbf24",
-        "durationSec": null,
-        "durationText": "時間不明"
+        "durationSec": 507,
+        "durationText": "8:27"
       },
       {
-        "videoId": "IOg7Frb5ZaY",
-        "title": "高市首相「まあ」発言批判殺到 G20顔なし写真アップされる",
-        "url": "https://www.youtube.com/watch?v=IOg7Frb5ZaY",
-        "published": "2026-12-19T11:04:32+00:00",
-        "description": "#高市首相 #政治 #日本共産党 高市首相自衛隊員死亡事案の発言とG20について ★本を出版しました！ 『声を上げれば政治は動く』 44歳トップ当選！日本共産党千葉市議会議員の奮闘記 咢堂ブックオブザイヤー2024を受賞 https://a",
-        "channelName": "樺沢紫苑の樺チャンネル",
+        "videoId": "u2ZvgR9DhtE",
+        "title": "【面白すぎて異常な本】「読み終えてもまだ興奮する！久々にヤバい本見つけた！科学が認めた！ 引き寄せの法則 超大全」を世界一わかりやすく要約してみた【本要約】",
+        "url": "https://www.youtube.com/watch?v=u2ZvgR9DhtE",
+        "published": "2026-12-20T09:00:36+00:00",
+        "description": "▼Amazonの購入はこちら👉👉https://link.amazon/B0gOwydIf ▼楽天の購入はこちら👉👉https://a.r10.to/he8VOX ▼【目次】 0:00 ご挨拶・導入 1:29 本日のお品書き 1:5",
+        "channelName": "本要約チャンネル",
         "genreId": "health",
         "genreLabel": "健康知識",
         "genreColor": "#34d399",
-        "durationSec": null,
-        "durationText": "時間不明"
+        "durationSec": 2258,
+        "durationText": "37:38"
       },
       {
-        "videoId": "E5t609a95jA",
-        "title": "【ユニコーン上場の末路。儲かるのは一部の関係者だけ】ユニコーンには意味がない／一般の人が不利／管理報酬目当てのVC／CVCへの疑問／７割は小粒のまま／「上場後の倍率」を数えよ／３つの打ち手",
-        "url": "https://www.youtube.com/watch?v=E5t609a95jA",
-        "published": "2026-12-19T23:00:28+00:00",
-        "description": "━━━━━━━━━━━━━━━━━━━━ ▼【通勤・移動中に聴く】PIVOTアプリが便利 ・バックグラウンド再生（画面を閉じても聴ける） ・ダウンロード機能（オフラインで再生） ・音声再生（耳だけで学べる） すべて無料｜ダウンロードはこちら",
+        "videoId": "1wtUBaXi-Lc",
+        "title": "【衝撃】防災は「備えない」が正解？いつもの暮らしが命を守るフェーズフリー【NewsPicks／宇内梨沙／大東建託／防災グッズ／災害対策／賃貸／ぼ.く.ラボ／New Session】",
+        "url": "https://www.youtube.com/watch?v=1wtUBaXi-Lc",
+        "published": "2026-12-20T12:00:36+00:00",
+        "description": "【Sponsored by 大東建託】 ▼「いつもの暮らし」が防災になる賃貸住宅 https://bit.ly/3VRR4CY 「防災が大切だと分かっていても、なかなか行動に移せない」という方は少なくありません。 こうした課題を解決する新し",
+        "channelName": "NewsPicks",
+        "genreId": "business",
+        "genreLabel": "ビジネス・教養",
+        "genreColor": "#38bdf8",
+        "durationSec": 1847,
+        "durationText": "30:47"
+      },
+      {
+        "videoId": "FTZ4v4oQ2ig",
+        "title": "脳疲労は炭酸水で回復／感情を抑えてフェアプレイ促進／6分の散歩でパフォーマンス向上／一人より誰かと一緒に歩く方が効果的／立ち姿勢で認知の瞬発力アップ／脳のコンディションを整える最強の朝食【健康新常識】",
+        "url": "https://www.youtube.com/watch?v=FTZ4v4oQ2ig",
+        "published": "2026-12-20T11:00:33+00:00",
+        "description": "▼前編はこちら：https://youtu.be/s8MW_0M5yF8 ▼後編はこちら（この動画）：https://youtu.be/FTZ4v4oQ2ig ━━━━━━━━━━━━━━━━━━━━ ▼【通勤・移動中に聴く】PIVOTアプ",
         "channelName": "PIVOT 公式チャンネル",
         "genreId": "business",
         "genreLabel": "ビジネス・教養",
         "genreColor": "#38bdf8",
-        "durationSec": null,
-        "durationText": "時間不明"
-      },
-      {
-        "videoId": "ii9KZBBBlTE",
-        "title": "【高橋弘樹vsひろゆき】日銀が利上げ！住宅ローンどうなる？【ReHacQ生配信】",
-        "url": "https://www.youtube.com/watch?v=ii9KZBBBlTE",
-        "published": "2026-12-19T17:28:55+00:00",
-        "description": "新たな視点で経済・社会を見つめ直すビジネス動画メディア「ReHacQ」！ 今回は、ひろゆきさんにお越しいただき、 視聴者の皆様の質問に答える生配信を行いたいと思います。 出演者：ひろゆき 高橋弘樹 ●ReHacQアプリ 登録お願いします！ ",
-        "channelName": "ReHacQ−リハック−",
-        "genreId": "business",
-        "genreLabel": "ビジネス・教養",
-        "genreColor": "#38bdf8",
-        "durationSec": null,
-        "durationText": "時間不明"
+        "durationSec": 1081,
+        "durationText": "18:01"
       }
     ],
     "scriptTurnCount": 9
