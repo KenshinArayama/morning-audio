@@ -2,8 +2,8 @@ name: Daily Morning Audio
 
 on:
   schedule:
-    # 毎日 21:00 UTC = 06:00 JST
-    - cron: "0 21 * * *"
+    # 毎日 16:23 UTC = 01:23 JST（GitHub Actionsの遅延2〜3時間を見込んで前倒し・毎時00分の混雑を回避）
+    - cron: "23 16 * * *"
   workflow_dispatch:
 
 permissions:

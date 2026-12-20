@@ -12,4 +12,4 @@ npm.cmd test
 1. GitHub で新規リポジトリを作成し、このディレクトリをプッシュする。
 2. リポジトリの **Settings > Pages** で Source を `Deploy from a branch`、Branch を `main` / `/docs` に設定する。
 3. （任意）より自然なAIラジオ台本にする場合、**Settings > Secrets and variables > Actions** に `GEMINI_API_KEY` を登録する（未設定でもフォールバック台本で動作します）。
-4. 毎朝6:00 JSTに自動更新されたページをスマホの Brave でブックマークして再生する。
+4. 毎朝1:23 JST（遅延を見込んで前倒し実行）に自動更新されたページをスマホの Brave でブックマークして再生する。
