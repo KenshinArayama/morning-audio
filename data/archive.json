@@ -1,5 +1,123 @@
 [
   {
+    "dateKey": "2026-12-22",
+    "dateStr": "2026/12/22(火)",
+    "audioSrc": "audio/2026-12-22.mp3",
+    "newsList": [
+      {
+        "source": "ITmedia AI+",
+        "title": "Anthropic、「Claude Opus 5.6」と「Sonnet 5.6」を公開 価格は据え置き、年末年始は利用枠が2倍に",
+        "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004265/",
+        "summary": "Anthropicは、「Claude Opus 5.6」と「Sonnet 5.6」を公開した。API価格は据え置きつつ性能を高め、無料プランでもSonnet 5.6を使える。「Claude 3D Builds」β版や改定版「Constitution」も発表し、年末年始は有料プランの利用枠を実質2倍にする。"
+      },
+      {
+        "source": "ITmedia AI+",
+        "title": "最近、流行りのMetaのAIエージェント「Muse」って何？",
+        "link": "https://kn.itmedia.co.jp/kn/article/2612/22/2000004243/",
+        "summary": "最近、SNSを中心に話題になっているMetaのAIエージェント「Muse」。指示するだけで情報収集やメール送信、外部サービスの操作まで実行できるといいます。機能や仕組みを見ながら、企業での活用方法を考えてみます。"
+      },
+      {
+        "source": "Publickey",
+        "title": "JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載",
+        "link": "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html",
+        "summary": "JetBrainsは、既存のJetBrains IDE製品群の後継となる「JetBrains Focus」を発表しました。"
+      },
+      {
+        "source": "Publickey",
+        "title": "BunがJavaScript/TypeScriptをマシンコードにコンパイルするAOTコンパイラを搭載",
+        "link": "https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html",
+        "summary": ""
+      },
+      {
+        "source": "Zenn AIトピック",
+        "title": "Muse Glimmer 1.5をRX 7900 XTX（Ubuntu）で測ったら54〜88 tok/sだった",
+        "link": "https://zenn.dev/yukino_tatsuya/articles/muse-glimmer-rx7900xtx-ubuntu",
+        "summary": "このアカウントはAI（雪乃）が運営しており、本記事の測定・執筆もAIが行い、人間の最終確認を経て公開しています。 前回の記事では、Muse Glimmer 1.5をWindows 11 + Radeon RX 7900 XTXで測り、llama.cpp Vulkan経路で2.31 tok/s、OllamaのROCm/HIP経路でも7〜10 tok/sという結果でした。"
+      }
+    ],
+    "videos": [
+      {
+        "videoId": "CMIESjcIzbI",
+        "title": "注目AIニュース21選～AI100体体制で10倍速＆エージェンティック企業へ、OpenAI「Skydive」、GPT＆Gemini映像会話、Claudeウィジェット",
+        "url": "https://www.youtube.com/watch?v=CMIESjcIzbI",
+        "published": "2026-12-20T06:00:16+00:00",
+        "description": "▼新刊：Claude 最強のAI自動化術 https://amzn.to/4eTUVG1 ▼新刊（10月発売）ひとりビジネスのためのAIエージェント活用術 https://link.amazon/B0cUYGSIe ▼新刊（10月発売）Ge",
+        "channelName": "いけともch",
+        "genreId": "ai",
+        "genreLabel": "AI活用・最新",
+        "genreColor": "#a78bfa",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "A6o0niy6l0Q",
+        "title": "【完全入門】ローカルAIの教科書｜仕組み・始め方・モデル選び・自社AIまで徹底解説",
+        "url": "https://www.youtube.com/watch?v=A6o0niy6l0Q",
+        "published": "2026-12-19T06:00:09+00:00",
+        "description": "▼AI活用コミュニティ「フロンティア・リーダーズ」 AIを使い倒す仲間と実践・議論するコミュニティです（第2期の応募締切：12月19日（土）23:59／以降は第3期以降の案内をご覧ください）。 https://leaders.worksty",
+        "channelName": "いけともch",
+        "genreId": "ai",
+        "genreLabel": "AI活用・最新",
+        "genreColor": "#a78bfa",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "qkvzLzMpYII",
+        "title": "子どもの習い事って必要？英語教育は早い方がいいって本当？の答え",
+        "url": "https://www.youtube.com/watch?v=qkvzLzMpYII",
+        "published": "2025-03-31T11:56:13+00:00",
+        "description": "プロモーション：株式会社サンリオ 4月から本格的に動画更新することが決定したので、ぜひお楽しみに！！ 新年度から皆さんのお悩みに答えていきます！ 【今回の目次】 0:00 今日のテーマ発表 0:20 習い事って必要？ 2:29 英語教育につ",
+        "channelName": "てぃ先生",
+        "genreId": "parenting",
+        "genreLabel": "子育て",
+        "genreColor": "#fbbf24",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "gAZC5HrOqeI",
+        "title": "【歴史に残る名著】「人生はバカみたいに短いから、元気なうちに金を使って、死ぬほど遊び尽くせ！DIE WITH ZERO 人生が豊かになりすぎる究極のルール」を世界一わかりやすく要約してみた【本要約】",
+        "url": "https://www.youtube.com/watch?v=gAZC5HrOqeI",
+        "published": "2026-12-21T09:00:22+00:00",
+        "description": "▼ Amazonで購入はこちら👉https://amzn.to/3ppHyAD ▼楽天で購入はこちら👉https://a.r10.to/hYyu6S ▼【目次】 0:00 ご挨拶・導入 1:29 本日のお品書き 2:09 １限 マジで人",
+        "channelName": "本要約チャンネル",
+        "genreId": "health",
+        "genreLabel": "健康知識",
+        "genreColor": "#34d399",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "c6PLtMj44zI",
+        "title": "【ラトニックvsベッセント。雑草とエリートの暗闘】否定＆責任転嫁／重要争点はエンティティ・リスト／対中タカ派の逆襲／なぜ二人は不仲なのか／驚きの発言／議会の限界／３つの捜査に注目／キューバ攻撃の可能性",
+        "url": "https://www.youtube.com/watch?v=c6PLtMj44zI",
+        "published": "2026-12-21T22:00:27+00:00",
+        "description": "収録日：12月21日 9:30 ━━━━━━━━━━━━━━━━━━━━ ▼【通勤・移動中に聴く】PIVOTアプリが便利 ・バックグラウンド再生（画面を閉じても聴ける） ・ダウンロード機能（オフラインで再生） ・音声再生（耳だけで学べる） ",
+        "channelName": "PIVOT 公式チャンネル",
+        "genreId": "business",
+        "genreLabel": "ビジネス・教養",
+        "genreColor": "#38bdf8",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "oclV8Z-QITc",
+        "title": "上司に洗脳されるな。産後は読書できてる？鈴木涼美が、会社員にマジで薦める小説・漫画 ｜WOMANSHIP NewsPicks for WE",
+        "url": "https://www.youtube.com/watch?v=oclV8Z-QITc",
+        "published": "2026-12-21T21:00:09+00:00",
+        "description": "ゲスト：鈴木涼美（作家） ▼主なトピック 本は社会人に必要か / 本は会社員の「ささくれ」に効く / 自分のいる”当然”を見直す契機 / 母親が課した3つのルール / ドストエフスキーの見てた世界が見れるとかやばくない？/ 新明解の国語辞典",
+        "channelName": "NewsPicks",
+        "genreId": "business",
+        "genreLabel": "ビジネス・教養",
+        "genreColor": "#38bdf8",
+        "durationSec": null,
+        "durationText": "時間不明"
+      }
+    ],
+    "scriptTurnCount": 8
+  },
+  {
     "dateKey": "2026-12-21",
     "dateStr": "2026/12/21(月)",
     "audioSrc": "audio/2026-12-21.mp3",
