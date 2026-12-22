@@ -1,5 +1,123 @@
 [
   {
+    "dateKey": "2026-12-23",
+    "dateStr": "2026/12/23(水)",
+    "audioSrc": "audio/2026-12-23.mp3",
+    "newsList": [
+      {
+        "source": "ITmedia AI+",
+        "title": "AI「Muse」からメルカリに出品できる 専用コネクタ追加",
+        "link": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004292/",
+        "summary": "Museのコネクタ設定画面でメルカリにログインし、アクセス権限を付与すれば、Museから出品したり、出品した商品を管理したりできる。"
+      },
+      {
+        "source": "ITmedia AI+",
+        "title": "「Claude Codeを使いこなす社内FDE」を育てるには？ 具体策をまとめた無料資料",
+        "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news043.html",
+        "summary": "AIで業務改善を進めたいという各部署の要望に、情報システム部門だけで応えるには限界がある。解決策になり得るのが、現業部門の従業員を“開発の担い手”に育てることだ。その進め方をまとめた資料の内容とは。"
+      },
+      {
+        "source": "Publickey",
+        "title": "Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に",
+        "link": "https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html",
+        "summary": ""
+      },
+      {
+        "source": "Publickey",
+        "title": "JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載",
+        "link": "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html",
+        "summary": "JetBrainsは、既存のJetBrains IDE製品群の後継となる「JetBrains Focus」を発表しました。"
+      },
+      {
+        "source": "Zenn AIトピック",
+        "title": "MuseのおかげでEvernoteのサブスクを止められた話 ― 年17,899円にサヨナラバイバイ",
+        "link": "https://zenn.dev/orange_aozora/articles/b06ed4eb60e7a1",
+        "summary": "「とりあえず何でも放り込んでおけば検索で見つかる」という手軽さは、最初は本当に便利でした。当初はアプリの動作も軽快だったように思います。 2023年の料金改定以降、無料プランの制限が厳しくなり、複数端末からアクセスするにはサブスクが必須になりました。 別サービスへ移行しようと、ため込んだノートをエクスポートしても、出力形式はENEX、HTML、PDFと、そのままでは扱いづらいものばかり。結局、渋々課金して使い続けることになりました。"
+      }
+    ],
+    "videos": [
+      {
+        "videoId": "ZRrrjXXSO6M",
+        "title": "【速報】Claude最新モデルOpus 5.6が公開。GPT-6.3を本当に抜き返したのか？Gemini 4・Opus 5.5と4モデルを同じ依頼で比較。Claude Codeの本質と使い方も",
+        "url": "https://www.youtube.com/watch?v=ZRrrjXXSO6M",
+        "published": "2026-12-22T14:10:53+00:00",
+        "description": "AnthropicがClaudeの最新モデル「Opus 5.6」を公開しました。GPT-6.3をもう抜き返したのか、数字と実物の両方で確かめます。 GPT-6.3 Astra・Gemini 4 Neon・Opus 5.5にも同じ依頼を出して",
+        "channelName": "チャエン【AI研究所】",
+        "genreId": "ai",
+        "genreLabel": "AI活用・最新",
+        "genreColor": "#a78bfa",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "uVAN803cKYk",
+        "title": "3Dモデルを作るならこれ一択！写真1枚で自分がフィギュアに。Claude Code×Hi3D MCPの使い方を実演。GPT-6だけで作るとどこまで差が出る？同じ画像から作ったモデルを5項目で徹底比較！",
+        "url": "https://www.youtube.com/watch?v=uVAN803cKYk",
+        "published": "2026-12-22T10:00:02+00:00",
+        "description": "Hi3D 専用リンク https://www.hi3d.ai/?utm_source=koc_kol_YTB&utm_medium=subscribe&utm_campaign=CE12&redeemCodeType=FIRST_SUBSC",
+        "channelName": "チャエン【AI研究所】",
+        "genreId": "ai",
+        "genreLabel": "AI活用・最新",
+        "genreColor": "#a78bfa",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "qkvzLzMpYII",
+        "title": "子どもの習い事って必要？英語教育は早い方がいいって本当？の答え",
+        "url": "https://www.youtube.com/watch?v=qkvzLzMpYII",
+        "published": "2025-03-31T11:56:13+00:00",
+        "description": "プロモーション：株式会社サンリオ 4月から本格的に動画更新することが決定したので、ぜひお楽しみに！！ 新年度から皆さんのお悩みに答えていきます！ 【今回の目次】 0:00 今日のテーマ発表 0:20 習い事って必要？ 2:29 英語教育につ",
+        "channelName": "てぃ先生",
+        "genreId": "parenting",
+        "genreLabel": "子育て",
+        "genreColor": "#fbbf24",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "u2ZvgR9DhtE",
+        "title": "【面白すぎて異常な本】「読み終えてもまだ興奮する！久々にヤバい本見つけた！科学が認めた！ 引き寄せの法則 超大全」を世界一わかりやすく要約してみた【本要約】",
+        "url": "https://www.youtube.com/watch?v=u2ZvgR9DhtE",
+        "published": "2026-12-20T09:00:36+00:00",
+        "description": "▼Amazonの購入はこちら👉👉https://link.amazon/B0gOwydIf ▼楽天の購入はこちら👉👉https://a.r10.to/he8VOX ▼【目次】 0:00 ご挨拶・導入 1:29 本日のお品書き 1:5",
+        "channelName": "本要約チャンネル",
+        "genreId": "health",
+        "genreLabel": "健康知識",
+        "genreColor": "#34d399",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "9cTvDwATfqc",
+        "title": "【高橋弘樹vs山本一太】群馬県知事と年末生トーク！2026年の総括と2027年の展望【ReHacQ生配信】",
+        "url": "https://www.youtube.com/watch?v=9cTvDwATfqc",
+        "published": "2026-12-22T12:44:00+00:00",
+        "description": "新たな視点で経済・社会を見つめ直すビジネス動画メディア「ReHacQ」！ 今回は群馬県知事の山本一太さんにお越しいただき、 群馬県の2026年の総括と2027年の展望、 群馬県が抱えている課題についてお話をお伺いします。 出演者：山本一太（",
+        "channelName": "ReHacQ−リハック−",
+        "genreId": "business",
+        "genreLabel": "ビジネス・教養",
+        "genreColor": "#38bdf8",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "Qe4Tix_N_-c",
+        "title": "「男性は不倫相手かスパイかも見分けられない」産休より整形が理解される日本【ユリエコリンズ×スタンダップコメディ】",
+        "url": "https://www.youtube.com/watch?v=Qe4Tix_N_-c",
+        "published": "2026-12-22T12:30:34+00:00",
+        "description": "番組のフル視聴（55分）はこちらから https://npx.me/s/GaTgbTux 10日間無料トライアル実施中 https://s.npx.me/ySXyEJt8 _____ スタンダップコメディは「弱者のアート」 日米で違う失言へ",
+        "channelName": "NewsPicks",
+        "genreId": "business",
+        "genreLabel": "ビジネス・教養",
+        "genreColor": "#38bdf8",
+        "durationSec": null,
+        "durationText": "時間不明"
+      }
+    ],
+    "scriptTurnCount": 8
+  },
+  {
     "dateKey": "2026-12-22",
     "dateStr": "2026/12/22(火)",
     "audioSrc": "audio/2026-12-22.mp3",
