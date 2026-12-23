@@ -1,5 +1,110 @@
 [
   {
+    "dateKey": "2026-12-24",
+    "dateStr": "2026/12/24(木)",
+    "audioSrc": "audio/2026-12-24.mp3",
+    "newsList": [
+      {
+        "source": "ITmedia AI+",
+        "title": "「ホロライブ」運営のカバー、情報漏えいか Notion AI事案に起因 「公表までに時間を要した」理由は？",
+        "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004344/",
+        "summary": "VTuber事務所「ホロライブプロダクション」を運営するカバーは、同社が利用するクラウド型ワークスペース「Notion」のAI機能「Notion AI」で扱った一部の情報が漏えいした可能性があると発表した。"
+      },
+      {
+        "source": "ITmedia AI+",
+        "title": "人型ロボ「時計は8階にあるで」――エディオンはなぜ、“売り物ではないロボット”を置くのか【実物を見てきた】",
+        "link": "https://www.itmedia.co.jp/business/articles/2612/23/news079.html",
+        "summary": "エディオンなんば本店で、人型ロボットが接客していた。エディオンはなぜ「売り物ではないロボット」を店舗に置いたのか。実際に見てきて、狙いを探った。"
+      },
+      {
+        "source": "Publickey",
+        "title": "国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所",
+        "link": "https://www.publickey1.jp/blog/26/ai3040.html",
+        "summary": "調査会社の矢野経済研究所は国内の生成AIおよびAIエージェントの利用実態に関する法人アンケート調査結果を発表しました。"
+      },
+      {
+        "source": "Publickey",
+        "title": "Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に",
+        "link": "https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html",
+        "summary": ""
+      },
+      {
+        "source": "Zenn AIトピック",
+        "title": "2026年12月、AI動画モデル乱立期に予算を溶かさず30分でブラインド検証する実装ガイド",
+        "link": "https://zenn.dev/jinhan/articles/38f4dad208502c",
+        "summary": "5秒の動画が6本、請求明細には4件。残りの2件はどこへ行ったのか。 動画生成の比較テストで、前回の出力を基準に使い回したとします。今夜の予算を決めるとき、その2本の追加費用はゼロです。ところが、来週からどのモデルで量産するかを決めるときにもゼロで計算すると、毎回、現行モデルがやけに安く見えます。 この記事では、今回支払う金額と、同じカットを次回つくる費用を分けて計算します。"
+      }
+    ],
+    "videos": [
+      {
+        "videoId": "iXeLaPiSIr0",
+        "title": "中国の最先端フィジカルAIがすごすぎた！人型Unitree・リハビリFourier・マッサージFlexiv・縫製JACK・ByteDance展示会へ｜値段から操縦まで企業で使えるロボットとは？【前編】",
+        "url": "https://www.youtube.com/watch?v=iXeLaPiSIr0",
+        "published": "2026-12-23T14:04:50+00:00",
+        "description": "人手不足でロボットの導入を考えている会社の方へ。会社で使えるのはどれかを確かめに、上海・杭州・北京のロボットの現場を6か所まわってきました。 人型ロボットと四足ロボットは北京の店で値札まで確認。布を1枚だけめくる縫うロボット、力加減が得意な",
+        "channelName": "チャエン【AI研究所】",
+        "genreId": "ai",
+        "genreLabel": "AI活用・最新",
+        "genreColor": "#a78bfa",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "qkvzLzMpYII",
+        "title": "子どもの習い事って必要？英語教育は早い方がいいって本当？の答え",
+        "url": "https://www.youtube.com/watch?v=qkvzLzMpYII",
+        "published": "2025-03-31T11:56:13+00:00",
+        "description": "プロモーション：株式会社サンリオ 4月から本格的に動画更新することが決定したので、ぜひお楽しみに！！ 新年度から皆さんのお悩みに答えていきます！ 【今回の目次】 0:00 今日のテーマ発表 0:20 習い事って必要？ 2:29 英語教育につ",
+        "channelName": "てぃ先生",
+        "genreId": "parenting",
+        "genreLabel": "子育て",
+        "genreColor": "#fbbf24",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "YgWChjQ7Hf4",
+        "title": "【しょうもない人生を変える】「クソどうでもいいことを、マジで全部捨てて、毎日朝４時半に起きろ！人生が変わる最強の習慣」を世界一わかりやすく要約してみた【本要約】",
+        "url": "https://www.youtube.com/watch?v=YgWChjQ7Hf4",
+        "published": "2026-12-23T09:00:27+00:00",
+        "description": "▼Amazonの購入はこちら👉👉https://amzn.to/4hsFtC8 ▼楽天の購入はこちら👉👉https://a.r10.to/h5dc06 ▼【目次】 0:00 ご挨拶・導入 1:35 本日のお品書き 1:58 １限 ク",
+        "channelName": "本要約チャンネル",
+        "genreId": "health",
+        "genreLabel": "健康知識",
+        "genreColor": "#34d399",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "3-4tgI06coA",
+        "title": "【2027年超予測：不動産 】値下がりは「バブル崩壊」なのか？／都心3区はピークから2割下がる／1〜3月が直近の好機／利上げ止まれば取引回復／成約件数は27年後半に底を打つ／不動産会社の統廃合進む",
+        "url": "https://www.youtube.com/watch?v=3-4tgI06coA",
+        "published": "2026-12-23T16:01:44+00:00",
+        "description": "23日(水)12:00~の生配信は、TERASSの江口亮介社長をお招きして、2027年の不動産を展望をお伺いします。 ＜ゲスト＞ 江口亮介｜TERASS CEO 慶應義塾大学経済学部卒業。2012年にリクルート入社。SUUMOの広告営業や商",
+        "channelName": "PIVOT 公式チャンネル",
+        "genreId": "business",
+        "genreLabel": "ビジネス・教養",
+        "genreColor": "#38bdf8",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "vxKBCFAWsOE",
+        "title": "進化の先にAIは「神」になるのか？人間が生み出したAIを、人間は制御し続けられるのか【NewsPicks/磯田道史/波頭亮/人工知能/日本人/歴史/幸福/AIの脅威/神/社会秩序/AI時代の非AI論】",
+        "url": "https://www.youtube.com/watch?v=vxKBCFAWsOE",
+        "published": "2026-12-23T13:00:26+00:00",
+        "description": "【Sponsored by JT】 シリーズ最終回となる今回は、歴史学者・磯田道史氏を迎え、「AIは人間にとって“神”になるのか」に迫ります。 AIは今、正しさを決める“神”の座に近づきつつあります。使い方次第では、電力や通信さえ止めかねな",
+        "channelName": "NewsPicks",
+        "genreId": "business",
+        "genreLabel": "ビジネス・教養",
+        "genreColor": "#38bdf8",
+        "durationSec": null,
+        "durationText": "時間不明"
+      }
+    ],
+    "scriptTurnCount": 8
+  },
+  {
     "dateKey": "2026-12-23",
     "dateStr": "2026/12/23(水)",
     "audioSrc": "audio/2026-12-23.mp3",
@@ -651,98 +756,6 @@
         "genreColor": "#38bdf8",
         "durationSec": null,
         "durationText": "時間不明"
-      }
-    ],
-    "scriptTurnCount": 9
-  },
-  {
-    "dateKey": "2026-12-17",
-    "dateStr": "2026/12/17(木)",
-    "audioSrc": "audio/2026-12-17.mp3",
-    "newsList": [
-      {
-        "source": "ITmedia AI+",
-        "title": "「AIエージェント」の自律行動、その責任は誰が持つ？ 権限設計と管理のポイント【無料資料】",
-        "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news032.html",
-        "summary": "AIエージェントに社内システムやデータへのアクセスを許可する場合、どこまで権限を渡せばよいのか。想定外の動作が起きた際の責任は誰が負うのか。こうした検討のポイントをまとめた資料を紹介する。"
-      },
-      {
-        "source": "ITmedia AI+",
-        "title": "AIエージェント開発の遅れ、原因は「構築の難しさ」じゃなかった Anthropicが指摘する“真の元凶”",
-        "link": "https://www.itmedia.co.jp/enterprise/articles/2612/17/news011.html",
-        "summary": "企業のAIエージェント開発が遅れるとき、エージェント自体の構築の難しさが原因になることは少ないとAnthropicはみている。同社で顧客の導入を支援するエンジニア15人のうち14人が、同じ問題を挙げた。"
-      },
-      {
-        "source": "Publickey",
-        "title": "GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開",
-        "link": "https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html",
-        "summary": "GitHubは、プルリクエストの理解を助けるために画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビューとして公開しました。 Pull requests now include an A..."
-      },
-      {
-        "source": "Publickey",
-        "title": "HashiCorpの「HCP Terraform」、サービス停止からようやく回復。提供ソフトウェアについても問題ないと",
-        "link": "https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html",
-        "summary": "IBM傘下のHashiCorpは、12月8日から発生していた社内システムやクラウドサービスへの外部からの侵入の疑いについて調査と検証が完了したとし、クラウドサービスおよびソフトウェアの提供について再開したことを明らかにしました。 Hashi..."
-      },
-      {
-        "source": "Zenn AIトピック",
-        "title": "[EXE] AIは見つける係、コードで書いたテストは守る係：Playwrightとe2eで同じテストを試した記録",
-        "link": "https://zenn.dev/tsukimi_soba/articles/exe-e2e-playwright-ai-testing",
-        "summary": "e2eというライブラリが気になったため、Playwrightとの違いを知るために同じテストをそれぞれで作成してみました。 実施してみてわかったこととして、アウトプットが一意に定まるテストはPlaywrightもe2eも同様に実施可能でした。 e2eは通常のテストに加え、エージェン"
-      }
-    ],
-    "videos": [
-      {
-        "videoId": "1mBRDGri4Ew",
-        "title": "【太田上田の神回に学ぶ】過去データ全部入れてもAI漫才がダメだった理由と、仕事で限界を超える3つの方法",
-        "url": "https://www.youtube.com/watch?v=1mBRDGri4Ew",
-        "published": "2026-12-14T11:00:39+00:00",
-        "description": "▼新刊：自分の強みを120％引き出すAI仕事術 リバースナレッジ https://link.amazon/B0beqJKgo ▼新刊（10月発売）ひとりビジネスのためのAIエージェント活用術 https://link.amazon/B0cU",
-        "channelName": "いけともch",
-        "genreId": "ai",
-        "genreLabel": "AI活用・最新",
-        "genreColor": "#a78bfa",
-        "durationSec": 1875,
-        "durationText": "31:15"
-      },
-      {
-        "videoId": "qkvzLzMpYII",
-        "title": "子どもの習い事って必要？英語教育は早い方がいいって本当？の答え",
-        "url": "https://www.youtube.com/watch?v=qkvzLzMpYII",
-        "published": "2025-03-31T11:56:13+00:00",
-        "description": "プロモーション：株式会社サンリオ 4月から本格的に動画更新することが決定したので、ぜひお楽しみに！！ 新年度から皆さんのお悩みに答えていきます！ 【今回の目次】 0:00 今日のテーマ発表 0:20 習い事って必要？ 2:29 英語教育につ",
-        "channelName": "てぃ先生",
-        "genreId": "parenting",
-        "genreLabel": "子育て",
-        "genreColor": "#fbbf24",
-        "durationSec": 507,
-        "durationText": "8:27"
-      },
-      {
-        "videoId": "6bI88_UFziY",
-        "title": "元ゴールドマン・サックスたちが贈る年末特別企画 「意識が高いクリスマスパーティー」今年一番の学びは？/前編【土居明莉×田中渓】/MONEY&MATE（マネーメイト）",
-        "url": "https://www.youtube.com/watch?v=6bI88_UFziY",
-        "published": "2026-12-17T10:00:17+00:00",
-        "description": "番組のフル視聴はこちらから https://npx.me/s/33Y3S9Uc 10日間無料トライアル実施中 https://s.npx.me/ySXyEJt8 _____ 元ゴールドマン・サックスの先輩・後輩でありながら、MONEY&MA",
-        "channelName": "NewsPicks",
-        "genreId": "business",
-        "genreLabel": "ビジネス・教養",
-        "genreColor": "#38bdf8",
-        "durationSec": 922,
-        "durationText": "15:22"
-      },
-      {
-        "videoId": "rXnERJDHy4c",
-        "title": "【世界秩序は崩壊したのか？】米国の弱体化と中露の台頭／WHO脱退とICC敵視／新興国が握る新ルール3要件／国際秩序を支える力・制度・規範／ウクライナ侵攻とイラン攻撃／次の秩序を作る3つの条件",
-        "url": "https://www.youtube.com/watch?v=rXnERJDHy4c",
-        "published": "2026-12-17T09:01:12+00:00",
-        "description": "国際情勢・地政学の最前線を全10回で網羅的に学ぶ「戦争と平和を読み解く」。中国、ロシア、サイバー空間、アジアの安全保障。国際情勢の変化は、いまやビジネスや投資の判断に直結するテーマとなった今。国際政治のニュースを理解するための基礎を、慶應義",
-        "channelName": "PIVOT 公式チャンネル",
-        "genreId": "business",
-        "genreLabel": "ビジネス・教養",
-        "genreColor": "#38bdf8",
-        "durationSec": 1152,
-        "durationText": "19:12"
       }
     ],
     "scriptTurnCount": 9
