@@ -1,5 +1,110 @@
 [
   {
+    "dateKey": "2026-12-26",
+    "dateStr": "2026/12/26(土)",
+    "audioSrc": "audio/2026-12-26.mp3",
+    "newsList": [
+      {
+        "source": "ITmedia AI+",
+        "title": "「AIが鉄砲なら、データは火薬と鉛」 元経産省・和泉氏、みずほFG、日立ヴァンタラが語る「データ主導権」時代の勝ち筋",
+        "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html",
+        "summary": "AIエージェントに業務を任せるとき、どのデータを使わせ、どこまでの処理を許すのかを誰が決めるのか。「データを保有しているだけ」の状態から抜け出すには何が必要か。AIST Solutions、みずほフィナンシャルグループ、日立ヴァンタラの3者の議論から探る。"
+      },
+      {
+        "source": "ITmedia AI+",
+        "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
+        "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
+        "summary": "Microsoftは、AIエージェントを用いたサイバー攻撃の実態を、攻撃者の設定不備で露出した会話記録の分析に基づいて公開した。指示を誤解して全額を移し攻撃者に叱責される例や、架空データを返す例を紹介。約16億トークンの推論コストはわずか約30ドルと試算した。"
+      },
+      {
+        "source": "Publickey",
+        "title": "2026年にPublickeyでよく読まれた記事はどれ？ 年間人気記事トップ10発表！",
+        "link": "https://www.publickey1.jp/blog/26/2026publickey_10.html",
+        "summary": "2026年もPublickeyをご愛読いただきましてありがとうございます。今年はみなさまにとってどんな一年だったでしょうか。"
+      },
+      {
+        "source": "Publickey",
+        "title": "国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所",
+        "link": "https://www.publickey1.jp/blog/26/ai3040.html",
+        "summary": "調査会社の矢野経済研究所は国内の生成AIおよびAIエージェントの利用実態に関する法人アンケート調査結果を発表しました。"
+      },
+      {
+        "source": "Zenn AIトピック",
+        "title": "需要の下調べをAIに任せ切ったら、狙う相手を自分で決めた覚えが無かった",
+        "link": "https://zenn.dev/mkame18/articles/ai-demand-validation-unread-sources",
+        "summary": "Webエンジニアとして働きながら事業を立ち上げようとしている私には、需要の下調べで英語の投稿を読むのが負担でした。 AIだけでどこまでできるかを試したいとも思い、2026年8月、英語圏の開発会社向けの、クライアントへの進捗報告を助けるツールに需要があるかの下調べをAIエージェントに任せ切りました。 狙う相手や作る範囲を自分で決めた覚えが無かったことが、いちばん想定と違いました。"
+      }
+    ],
+    "videos": [
+      {
+        "videoId": "nP-Ya8tSGkQ",
+        "title": "既にロボットが店員として働いている！ファミリーマート×Galbot・無人倉庫・AUBOのロボットアームまで｜中国の最先端フィジカルAIに潜入【後編】",
+        "url": "https://www.youtube.com/watch?v=nP-Ya8tSGkQ",
+        "published": "2026-12-25T11:00:13+00:00",
+        "description": "人手不足でロボットの導入を考えている会社の方へ。接客・倉庫・力仕事・収穫をどこまでロボットに任せられるのか、北京で実際に動いているところを見てきました。 ファミリーマートのロボット店員に注文して商品を受け取り、無人の倉庫で棚から取り出す様子",
+        "channelName": "チャエン【AI研究所】",
+        "genreId": "ai",
+        "genreLabel": "AI活用・最新",
+        "genreColor": "#a78bfa",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "qkvzLzMpYII",
+        "title": "子どもの習い事って必要？英語教育は早い方がいいって本当？の答え",
+        "url": "https://www.youtube.com/watch?v=qkvzLzMpYII",
+        "published": "2025-03-31T11:56:13+00:00",
+        "description": "プロモーション：株式会社サンリオ 4月から本格的に動画更新することが決定したので、ぜひお楽しみに！！ 新年度から皆さんのお悩みに答えていきます！ 【今回の目次】 0:00 今日のテーマ発表 0:20 習い事って必要？ 2:29 英語教育につ",
+        "channelName": "てぃ先生",
+        "genreId": "parenting",
+        "genreLabel": "子育て",
+        "genreColor": "#fbbf24",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "eocKb39Lo_A",
+        "title": "【今日中にこの5つ捨てろ】「滅茶苦茶つらいけど、それでもやる価値がある！覚悟決めてこの３つやれ世界のハイパフォーマーが学んだ「最高の自分」の引き出し方」を世界一わかりやすく要約してみた【本要約】",
+        "url": "https://www.youtube.com/watch?v=eocKb39Lo_A",
+        "published": "2026-12-25T09:00:09+00:00",
+        "description": "▼Amazonの購入はこちら👉👉https://amzn.to/4hPVZN4 ▼楽天の購入はこちら👉👉https://a.r10.to/hRPrT1 ▼【目次】 0:00 ご挨拶・導入 1:04 本日のお品書き 1:29 １限 【",
+        "channelName": "本要約チャンネル",
+        "genreId": "health",
+        "genreLabel": "健康知識",
+        "genreColor": "#34d399",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "SAh4sY2o_mw",
+        "title": "AI犯罪の異常な手口を天才ハッカーが暴く/ AIで稼げる人は何が違う？/ 「人間ではありえない」サイバー攻撃（ひろゆき 安野貴博 ベテランち たむらかえ 辻知希） #路地裏インデックス",
+        "url": "https://www.youtube.com/watch?v=SAh4sY2o_mw",
+        "published": "2026-12-25T13:00:13+00:00",
+        "description": "番組のフル視聴（144分）はこちらから https://npx.me/s/2kpI2Oyi 10日間無料トライアル実施中 https://s.npx.me/ySXyEJt8 AIで、犯罪も稼ぎ方も変わった。 顔も声も偽装できる時代、どう身を",
+        "channelName": "NewsPicks",
+        "genreId": "business",
+        "genreLabel": "ビジネス・教養",
+        "genreColor": "#38bdf8",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "gtwix9BoIcE",
+        "title": "「信用ならん業界なので」築古アパートを\"お宝\"に変えるプロの技。業界のレジェンドも認めた新しい不動産会社のかたち【NewsPicks/コスモバンク/不動産投資/大家】",
+        "url": "https://www.youtube.com/watch?v=gtwix9BoIcE",
+        "published": "2026-12-25T12:00:38+00:00",
+        "description": "【Sponsored by コスモバンク株式会社】 詳しくはこちら https://bit.ly/4ubukdO 宅建業者は全国で約13万社と、コンビニの数を上回る。 一方で、購入後の不具合や退去時の原状回復などをめぐる不動産トラブルの相談",
+        "channelName": "NewsPicks",
+        "genreId": "business",
+        "genreLabel": "ビジネス・教養",
+        "genreColor": "#38bdf8",
+        "durationSec": null,
+        "durationText": "時間不明"
+      }
+    ],
+    "scriptTurnCount": 9
+  },
+  {
     "dateKey": "2026-12-25",
     "dateStr": "2026/12/25(金)",
     "audioSrc": "audio/2026-12-25.mp3",
@@ -664,124 +769,6 @@
         "genreColor": "#38bdf8",
         "durationSec": 1081,
         "durationText": "18:01"
-      }
-    ],
-    "scriptTurnCount": 9
-  },
-  {
-    "dateKey": "2026-12-19",
-    "dateStr": "2026/12/19(土)",
-    "audioSrc": "audio/2026-12-19.mp3",
-    "newsList": [
-      {
-        "source": "ITmedia AI+",
-        "title": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
-        "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
-        "summary": "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Gemin"
-      },
-      {
-        "source": "ITmedia AI+",
-        "title": "「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に 従量課金で",
-        "link": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/",
-        "summary": "Word、Excel、PowerPointのCopilotと、AIエージェント「Copilot Cowork」、AIエージェント作成ツール「Copilot Studio」で、「GPT-6.3 Astra」が選べるようになった。"
-      },
-      {
-        "source": "Publickey",
-        "title": "WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ",
-        "link": "https://www.publickey1.jp/blog/26/webrailwayweb.html",
-        "summary": "Webアプリケーションのホスティングサービスを提供しているRailwayは、無料で静的Webサイトのホスティングを提供する新サービス「Railway Websites」を発表しました。 Introducing Railway Website..."
-      },
-      {
-        "source": "Publickey",
-        "title": "GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開",
-        "link": "https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html",
-        "summary": "GitHubは、プルリクエストの理解を助けるために画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビューとして公開しました。 Pull requests now include an A..."
-      },
-      {
-        "source": "Zenn AIトピック",
-        "title": "AIは忘れる。だから記録を残す ― 一般の人でもできる3つの小技",
-        "link": "https://zenn.dev/ai_kowaza_lab/articles/0cb49379725142",
-        "summary": "AIチャットを使っていると、こんな経験がありませんか。 前の会話で決めた前提を、新しい会話ではまた最初から説明することになる 長い会話の途中から、最初のほうの指示が効かなくなってくる 同じプロジェクトの話なのに、会話を変えるたびに条件を言い直している これはAIが不真面目だからで"
-      }
-    ],
-    "videos": [
-      {
-        "videoId": "Dfi3Rkh7IdE",
-        "title": "OpenAI「Skydive」はただの画面操作AIではない。これからの働き方が根本から変わる3つの理由",
-        "url": "https://www.youtube.com/watch?v=Dfi3Rkh7IdE",
-        "published": "2026-12-16T11:00:09+00:00",
-        "description": "▼新刊：Claude 最強のAI自動化術 https://amzn.to/4eTUVG1 ▼新刊（10月発売）ひとりビジネスのためのAIエージェント活用術 https://link.amazon/B0cUYGSIe ▼新刊（10月発売）Ge",
-        "channelName": "いけともch",
-        "genreId": "ai",
-        "genreLabel": "AI活用・最新",
-        "genreColor": "#a78bfa",
-        "durationSec": null,
-        "durationText": "時間不明"
-      },
-      {
-        "videoId": "ADOM9jRE2Xg",
-        "title": "【新機能】ChatGPTが速すぎる。僕がまだ喋ってるのにMacが動き出す。新機能「Skydive」でパワポ作成からGmailの下書きまでやってみた。声だけでPCを操作できる神ツールの実力を徹底検証",
-        "url": "https://www.youtube.com/watch?v=ADOM9jRE2Xg",
-        "published": "2026-12-16T10:24:59+00:00",
-        "description": "「パワポを開いて」と話しかけたら、まだ説明している途中でMacが動き始めました。 今回はOpenAIが発表したChatGPTの新機能「Skydive（スカイダイブ）」を実機で試しました。話しながらスライドを作り、Googleカレンダーで予定",
-        "channelName": "チャエン【AI研究所】",
-        "genreId": "ai",
-        "genreLabel": "AI活用・最新",
-        "genreColor": "#a78bfa",
-        "durationSec": null,
-        "durationText": "時間不明"
-      },
-      {
-        "videoId": "qkvzLzMpYII",
-        "title": "子どもの習い事って必要？英語教育は早い方がいいって本当？の答え",
-        "url": "https://www.youtube.com/watch?v=qkvzLzMpYII",
-        "published": "2025-03-31T11:56:13+00:00",
-        "description": "プロモーション：株式会社サンリオ 4月から本格的に動画更新することが決定したので、ぜひお楽しみに！！ 新年度から皆さんのお悩みに答えていきます！ 【今回の目次】 0:00 今日のテーマ発表 0:20 習い事って必要？ 2:29 英語教育につ",
-        "channelName": "てぃ先生",
-        "genreId": "parenting",
-        "genreLabel": "子育て",
-        "genreColor": "#fbbf24",
-        "durationSec": null,
-        "durationText": "時間不明"
-      },
-      {
-        "videoId": "IFdW6RzCJqc",
-        "title": "【家がホテル並みに変わる 】「この方法で掃除をやれば 、家がホテル以上にピカピカになる！がんばらない家事 やりたいことは全部やる！ラクして整う「ごきげん」ルール」【本要約】",
-        "url": "https://www.youtube.com/watch?v=IFdW6RzCJqc",
-        "published": "2026-12-18T09:00:02+00:00",
-        "description": "▼Amazonの購入はこちら👉👉https://link.amazon/B0eUZtdPu ▼楽天の購入はこちら👉👉https://a.r10.to/hgaOSc ▼【目次】 0:00 ご挨拶・導入 1:21 本日のお品書き 1:5",
-        "channelName": "本要約チャンネル",
-        "genreId": "health",
-        "genreLabel": "健康知識",
-        "genreColor": "#34d399",
-        "durationSec": null,
-        "durationText": "時間不明"
-      },
-      {
-        "videoId": "FLawrRU_zSw",
-        "title": "【マツダ毛籠CEOに問う。マツダは世界競争を生き抜けるか？】４つの課題／マツダ地獄は克服できたか／CX-5の手応え／自前主義に拘らない／国内生産70万台は死守／工場はどこまで自動化できる？",
-        "url": "https://www.youtube.com/watch?v=FLawrRU_zSw",
-        "published": "2026-12-19T00:00:28+00:00",
-        "description": "▼続きはこちら（12/20 9時 公開）：https://youtu.be/UKx8K4NsSEM ━━━━━━━━━━━━━━━━━━━━ ▼【通勤・移動中に聴く】PIVOTアプリが便利 ・バックグラウンド再生（画面を閉じても聴ける） ・",
-        "channelName": "PIVOT 公式チャンネル",
-        "genreId": "business",
-        "genreLabel": "ビジネス・教養",
-        "genreColor": "#38bdf8",
-        "durationSec": null,
-        "durationText": "時間不明"
-      },
-      {
-        "videoId": "frNkEPp9Gis",
-        "title": "マンション選びの新常識。「緑」で資産価値が変わる（NewsPicks/日鉄興和不動産/マンション/不動産/資産価値/マンション購入/住宅購入/生物多様性/岸谷蘭丸）",
-        "url": "https://www.youtube.com/watch?v=frNkEPp9Gis",
-        "published": "2026-12-18T13:00:25+00:00",
-        "description": "【Sponsored by 日鉄興和不動産株式会社】 ▼日鉄興和不動産の住まい｜リビオ - LIVIO｜人と向き合い、街をつくる。 https://bit.ly/3VUcjDW ▼ブランド｜日鉄興和不動産の住まい｜リビオ - LIVIO h",
-        "channelName": "NewsPicks",
-        "genreId": "business",
-        "genreLabel": "ビジネス・教養",
-        "genreColor": "#38bdf8",
-        "durationSec": null,
-        "durationText": "時間不明"
       }
     ],
     "scriptTurnCount": 9
