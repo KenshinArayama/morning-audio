@@ -1,5 +1,123 @@
 [
   {
+    "dateKey": "2026-12-28",
+    "dateStr": "2026/12/28(月)",
+    "audioSrc": "audio/2026-12-28.mp3",
+    "newsList": [
+      {
+        "source": "ITmedia AI+",
+        "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
+        "link": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+        "summary": ""
+      },
+      {
+        "source": "ITmedia AI+",
+        "title": "電通が社内問い合わせをTeamsに一本化 約2.2万人の窓口をAI前提でどう再構築した？",
+        "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
+        "summary": "電通はAIで社内問い合わせ窓口を一本化した。ITサービスデスクだけで月約3000件の問い合わせがあり、既存ツールのライセンス費用と有人対応の人件費が増えていた。IT、経理、法務、総務の相談を「Microsoft Teams」で受け付け、AIが一次対応する。"
+      },
+      {
+        "source": "Publickey",
+        "title": "2026年にPublickeyでよく読まれた記事はどれ？ 年間人気記事トップ10発表！",
+        "link": "https://www.publickey1.jp/blog/26/2026publickey_10.html",
+        "summary": "2026年もPublickeyをご愛読いただきましてありがとうございます。今年はみなさまにとってどんな一年だったでしょうか。"
+      },
+      {
+        "source": "Publickey",
+        "title": "国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所",
+        "link": "https://www.publickey1.jp/blog/26/ai3040.html",
+        "summary": "調査会社の矢野経済研究所は国内の生成AIおよびAIエージェントの利用実態に関する法人アンケート調査結果を発表しました。"
+      },
+      {
+        "source": "Zenn AIトピック",
+        "title": "デジタル庁のAIエージェント新方針をSIerは侮っていけない、民間RFPの事実上の標準がここにあるよ",
+        "link": "https://zenn.dev/syoshida07/articles/f711b71c52a428",
+        "summary": "先日、デジタル庁の有識者会議「第7回先進的AI利活用アドバイザリーボード」が開催され、政府機関における生成AIの導入状況やガバメントAI源内の利用実績、そして今後の調達・利活用ガイドライン改定方針案が公開された。"
+      }
+    ],
+    "videos": [
+      {
+        "videoId": "KoYMcNF_6xk",
+        "title": "注目AIニュース14選～人間の作業禁止令＆Claude Opus・Sonnet 5.6公開、OpenAI「Voyager」、AI同士が予定調整、偽スキルが首位に",
+        "url": "https://www.youtube.com/watch?v=KoYMcNF_6xk",
+        "published": "2026-12-27T06:00:27+00:00",
+        "description": "「HIX AI」はこちら： ・HIX AI チャット： https://cutt.ly/FyZfLOXC ・HIX AI スライド： https://cutt.ly/SySrxUTF スポンサード：HIX AI #PR ----------",
+        "channelName": "いけともch",
+        "genreId": "ai",
+        "genreLabel": "AI活用・最新",
+        "genreColor": "#a78bfa",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "ll4dj3TK2XE",
+        "title": "【10分でわかる】AI時代のセキュリティの基礎7つ。その使い方は社内で危ない？「送らないで」が守られない理由・だまされる手口・情報の行き先・会社と自分の守り方【限定講座の抜粋】",
+        "url": "https://www.youtube.com/watch?v=ll4dj3TK2XE",
+        "published": "2026-12-27T05:06:34+00:00",
+        "description": "そのAIの使い方、社内で危ないかもしれません。AIを仕事で使う前に知っておきたいセキュリティの基礎を10分にまとめました。 「送らないで」と頼んでもAIが守らない理由、入れた情報の行き先、会社と自分の守り方を順番に説明します。2026年12",
+        "channelName": "チャエン【AI研究所】",
+        "genreId": "ai",
+        "genreLabel": "AI活用・最新",
+        "genreColor": "#a78bfa",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "qkvzLzMpYII",
+        "title": "子どもの習い事って必要？英語教育は早い方がいいって本当？の答え",
+        "url": "https://www.youtube.com/watch?v=qkvzLzMpYII",
+        "published": "2025-03-31T11:56:13+00:00",
+        "description": "プロモーション：株式会社サンリオ 4月から本格的に動画更新することが決定したので、ぜひお楽しみに！！ 新年度から皆さんのお悩みに答えていきます！ 【今回の目次】 0:00 今日のテーマ発表 0:20 習い事って必要？ 2:29 英語教育につ",
+        "channelName": "てぃ先生",
+        "genreId": "parenting",
+        "genreLabel": "子育て",
+        "genreColor": "#fbbf24",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "fE44q8sjCyw",
+        "title": "【早起きより100倍重要】「2027年からは、早起き・運動・読書より、最優先の習慣がコレ！コレさえやればもう人生勝ったも同然です。うごける。つづく。変わる。やる気がなくても成果が出る「すごい仕組み」」",
+        "url": "https://www.youtube.com/watch?v=fE44q8sjCyw",
+        "published": "2026-12-27T09:00:32+00:00",
+        "description": "▼Amazonの購入はこちら👉👉https://link.amazon/B0i49f7Cf ▼楽天の購入はこちら👉👉https://a.r10.to/h52l2P ▼【目次】 0:00 ご挨拶・導入 1:21 本日のお品書き 1:4",
+        "channelName": "本要約チャンネル",
+        "genreId": "health",
+        "genreLabel": "健康知識",
+        "genreColor": "#34d399",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "xUJCxi1vkss",
+        "title": "【ReHacQ生配信】まったり忘年会2026！【堀大輔vs溝口勇児vs箕輪厚介vs高橋弘樹】",
+        "url": "https://www.youtube.com/watch?v=xUJCxi1vkss",
+        "published": "2026-12-27T17:24:55+00:00",
+        "description": "新たな視点で経済・社会を見つめ直すビジネス動画メディア「ReHacQ」！ 本日は溝口勇児さんと堀大輔さんと箕輪厚介さんにお越しいただき、 まったり忘年会をしたいと思います。 出演者：堀大輔 溝口勇児 箕輪厚介 高橋弘樹 証拠提出＆お問い合わ",
+        "channelName": "ReHacQ−リハック−",
+        "genreId": "business",
+        "genreLabel": "ビジネス・教養",
+        "genreColor": "#38bdf8",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "1myf3Y0wbRQ",
+        "title": "【ReHacQ生配信】政治家まったり忘年会2026！【いさ進一vs土田しんvs音喜多駿vs西田亮介vs高橋弘樹】",
+        "url": "https://www.youtube.com/watch?v=1myf3Y0wbRQ",
+        "published": "2026-12-27T15:19:49+00:00",
+        "description": "新たな視点で経済・社会を見つめ直すビジネス動画メディア「ReHacQ」！ 今回は、いさ進一さん、土田しんさん、音喜多駿さん、西田亮介さんにお越しいただき、政治家忘年会を行い、まったりお話をお伺いします。 出演者：いさ進一 土田しん 音喜多駿",
+        "channelName": "ReHacQ−リハック−",
+        "genreId": "business",
+        "genreLabel": "ビジネス・教養",
+        "genreColor": "#38bdf8",
+        "durationSec": null,
+        "durationText": "時間不明"
+      }
+    ],
+    "scriptTurnCount": 8
+  },
+  {
     "dateKey": "2026-12-26",
     "dateStr": "2026/12/26(土)",
     "audioSrc": "audio/2026-12-26.mp3",
@@ -664,111 +782,6 @@
         "genreColor": "#38bdf8",
         "durationSec": null,
         "durationText": "時間不明"
-      }
-    ],
-    "scriptTurnCount": 9
-  },
-  {
-    "dateKey": "2026-12-20",
-    "dateStr": "2026/12/20(日)",
-    "audioSrc": "audio/2026-12-20.mp3",
-    "newsList": [
-      {
-        "source": "ITmedia AI+",
-        "title": "Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え",
-        "link": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
-        "summary": "Google DeepMindでAIの内部動作解明チームを率いてきたニール・ナンダ氏が退社を発表した。AIの高度化に安全性研究や推論過程の監視が追い付かなくなっていると指摘し、「AI版チェルノブイリ」を防ぐため業界全体の開発ペース減速を訴えた。今後はAIリスク評価の非営利組織METRに参加する。"
-      },
-      {
-        "source": "ITmedia AI+",
-        "title": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
-        "link": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
-        "summary": "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した。一方、社内研究用モデルは対象外とする。安全確保や開発ペース抑制を理由とするが、業界関係者や米政府側からは反競争的だとして集中化を懸念する批判が出ている。"
-      },
-      {
-        "source": "Publickey",
-        "title": "WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ",
-        "link": "https://www.publickey1.jp/blog/26/webrailwayweb.html",
-        "summary": "Webアプリケーションのホスティングサービスを提供しているRailwayは、無料で静的Webサイトのホスティングを提供する新サービス「Railway Websites」を発表しました。"
-      },
-      {
-        "source": "Publickey",
-        "title": "GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開",
-        "link": "https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html",
-        "summary": "GitHubは、プルリクエストの理解を助けるために画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビューとして公開しました。"
-      },
-      {
-        "source": "Zenn AIトピック",
-        "title": "ChatGPTに『いい感じにまとめて』と頼むと失敗する理由。直し方3例",
-        "link": "https://zenn.dev/fmradio63/articles/db66c841921774",
-        "summary": "AIに「いい感じにまとめて」と頼んで、返ってきた文章がなんとなく違う。長すぎる、要点がずれている、自分の言葉じゃなくなっている。 原因はだいたい、指示の中に判断材料が入っていないことです。誰向けか、何のためか、どんな形か、守る条件は何か。この4つが無いと、AIは平均的な答えを返すしかありません。 よくある失敗指示を3つ、直し方とセットで紹介します。"
-      }
-    ],
-    "videos": [
-      {
-        "videoId": "CMIESjcIzbI",
-        "title": "注目AIニュース21選～AI100体体制で10倍速＆エージェンティック企業へ、OpenAI「Skydive」、GPT＆Gemini映像会話、Claudeウィジェット",
-        "url": "https://www.youtube.com/watch?v=CMIESjcIzbI",
-        "published": "2026-12-20T06:00:16+00:00",
-        "description": "▼新刊：Claude 最強のAI自動化術 https://amzn.to/4eTUVG1 ▼新刊（10月発売）ひとりビジネスのためのAIエージェント活用術 https://link.amazon/B0cUYGSIe ▼新刊（10月発売）Ge",
-        "channelName": "いけともch",
-        "genreId": "ai",
-        "genreLabel": "AI活用・最新",
-        "genreColor": "#a78bfa",
-        "durationSec": 4756,
-        "durationText": "1:19:16"
-      },
-      {
-        "videoId": "qkvzLzMpYII",
-        "title": "子どもの習い事って必要？英語教育は早い方がいいって本当？の答え",
-        "url": "https://www.youtube.com/watch?v=qkvzLzMpYII",
-        "published": "2025-03-31T11:56:13+00:00",
-        "description": "プロモーション：株式会社サンリオ 4月から本格的に動画更新することが決定したので、ぜひお楽しみに！！ 新年度から皆さんのお悩みに答えていきます！ 【今回の目次】 0:00 今日のテーマ発表 0:20 習い事って必要？ 2:29 英語教育につ",
-        "channelName": "てぃ先生",
-        "genreId": "parenting",
-        "genreLabel": "子育て",
-        "genreColor": "#fbbf24",
-        "durationSec": 507,
-        "durationText": "8:27"
-      },
-      {
-        "videoId": "OsCV5pn2lcY",
-        "title": "失恋を乗り越えるには、失恋を味わえ！【精神科医・樺沢紫苑】",
-        "url": "https://www.youtube.com/watch?v=OsCV5pn2lcY",
-        "published": "2026-12-20T11:00:13+00:00",
-        "description": "読者が選ぶビジネス書グランプリ２０２７。【イノベーション部門】『知性大全』に投票をお願いします。 https://business-book.jp 樺沢紫苑の新刊『知性大全 AI時代に不可欠な力』 https://www.amazon.co",
-        "channelName": "樺沢紫苑の樺チャンネル",
-        "genreId": "health",
-        "genreLabel": "健康知識",
-        "genreColor": "#34d399",
-        "durationSec": 1090,
-        "durationText": "18:10"
-      },
-      {
-        "videoId": "1wtUBaXi-Lc",
-        "title": "【衝撃】防災は「備えない」が正解？いつもの暮らしが命を守るフェーズフリー【NewsPicks／宇内梨沙／大東建託／防災グッズ／災害対策／賃貸／ぼ.く.ラボ／New Session】",
-        "url": "https://www.youtube.com/watch?v=1wtUBaXi-Lc",
-        "published": "2026-12-20T12:00:36+00:00",
-        "description": "【Sponsored by 大東建託】 ▼「いつもの暮らし」が防災になる賃貸住宅 https://bit.ly/3VRR4CY 「防災が大切だと分かっていても、なかなか行動に移せない」という方は少なくありません。 こうした課題を解決する新し",
-        "channelName": "NewsPicks",
-        "genreId": "business",
-        "genreLabel": "ビジネス・教養",
-        "genreColor": "#38bdf8",
-        "durationSec": 1847,
-        "durationText": "30:47"
-      },
-      {
-        "videoId": "FTZ4v4oQ2ig",
-        "title": "脳疲労は炭酸水で回復／感情を抑えてフェアプレイ促進／6分の散歩でパフォーマンス向上／一人より誰かと一緒に歩く方が効果的／立ち姿勢で認知の瞬発力アップ／脳のコンディションを整える最強の朝食【健康新常識】",
-        "url": "https://www.youtube.com/watch?v=FTZ4v4oQ2ig",
-        "published": "2026-12-20T11:00:33+00:00",
-        "description": "▼前編はこちら：https://youtu.be/s8MW_0M5yF8 ▼後編はこちら（この動画）：https://youtu.be/FTZ4v4oQ2ig ━━━━━━━━━━━━━━━━━━━━ ▼【通勤・移動中に聴く】PIVOTアプ",
-        "channelName": "PIVOT 公式チャンネル",
-        "genreId": "business",
-        "genreLabel": "ビジネス・教養",
-        "genreColor": "#38bdf8",
-        "durationSec": 1081,
-        "durationText": "18:01"
       }
     ],
     "scriptTurnCount": 9
