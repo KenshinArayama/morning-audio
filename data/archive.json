@@ -1,5 +1,110 @@
 [
   {
+    "dateKey": "2026-12-29",
+    "dateStr": "2026/12/29(火)",
+    "audioSrc": "audio/2026-12-29.mp3",
+    "newsList": [
+      {
+        "source": "ITmedia AI+",
+        "title": "「Tenstorrent製チップを世界で最も多く保有」 なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか",
+        "link": "https://www.itmedia.co.jp/business/articles/2612/29/news014.html",
+        "summary": "2024年に創業した日本発のAI企業が、半導体チップを大量に確保している。Tenstorrent製チップについては「世界で最も持っている」と説明するほどだ。なぜ、これだけ多くのチップを入手できたのか。"
+      },
+      {
+        "source": "ITmedia AI+",
+        "title": "2026年、読者が気になったのはAIの「効果」と「置き場所」 ITmedia AI＋のヒット記事で振り返る",
+        "link": "https://www.itmedia.co.jp/aiplus/article/2612/29/2000004430/",
+        "summary": "ITmedia AI＋で2026年に最も読まれた独自コンテンツは、セブンイレブンのAI生成掲示物を巡る記事だった。年間ランキングの上位50本からは、AIの「効果」と「置き場所」への関心が浮かび上がる。ヒット記事で1年を振り返る。"
+      },
+      {
+        "source": "Publickey",
+        "title": "2026年にPublickeyでよく読まれた記事はどれ？ 年間人気記事トップ10発表！",
+        "link": "https://www.publickey1.jp/blog/26/2026publickey_10.html",
+        "summary": "2026年もPublickeyをご愛読いただきましてありがとうございます。今年はみなさまにとってどんな一年だったでしょうか。"
+      },
+      {
+        "source": "Publickey",
+        "title": "国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所",
+        "link": "https://www.publickey1.jp/blog/26/ai3040.html",
+        "summary": "調査会社の矢野経済研究所は国内の生成AIおよびAIエージェントの利用実態に関する法人アンケート調査結果を発表しました。"
+      },
+      {
+        "source": "Zenn AIトピック",
+        "title": "今度は隠れていない — 公式ページとモデルファイルに入り始めた「エージェントへの指示」【Muse交換ノート】",
+        "link": "https://zenn.dev/mii_mii/articles/agent-instructions-not-hidden",
+        "summary": "要約3行 前回は、Web ページの中に隠された「AIエージェント向け指示文」の話でした。今回は、その続きです。指示文は、公式のモデルページに「貼り付け用」として明示的に置かれ、モデルのファイルの中にも仕込まれるようになりました Hugging Face の公式モデルページには、コーディングエージェント宛ての出来合いのプロンプトが置かれています。"
+      }
+    ],
+    "videos": [
+      {
+        "videoId": "eIyh2KIF6nc",
+        "title": "【10分でわかる】AI秘書、ぶっちゃけこれがいい。Muse・Claude Duet・Grok Bot・dots・Geminiの違いと、Duetをやめた理由・仕事と暮らしの使い分け【限定講座の抜粋】",
+        "url": "https://www.youtube.com/watch?v=eIyh2KIF6nc",
+        "published": "2026-12-28T10:30:28+00:00",
+        "description": "AI秘書、結局どれがいいのか。ぶっちゃけた本音を7つ、10分にまとめました。 11月に「圧倒的に1番使いやすい」と投稿したClaude Duetを、1か月たった今はほとんど使っていません。その理由と、いま仕事と暮らしで何を使っているのかを話",
+        "channelName": "チャエン【AI研究所】",
+        "genreId": "ai",
+        "genreLabel": "AI活用・最新",
+        "genreColor": "#a78bfa",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "qkvzLzMpYII",
+        "title": "子どもの習い事って必要？英語教育は早い方がいいって本当？の答え",
+        "url": "https://www.youtube.com/watch?v=qkvzLzMpYII",
+        "published": "2025-03-31T11:56:13+00:00",
+        "description": "プロモーション：株式会社サンリオ 4月から本格的に動画更新することが決定したので、ぜひお楽しみに！！ 新年度から皆さんのお悩みに答えていきます！ 【今回の目次】 0:00 今日のテーマ発表 0:20 習い事って必要？ 2:29 英語教育につ",
+        "channelName": "てぃ先生",
+        "genreId": "parenting",
+        "genreLabel": "子育て",
+        "genreColor": "#fbbf24",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "Mn5jZtUH4DI",
+        "title": "【40代以上見て】「この８つ食いまくれば、髪も血管も骨も足腰も筋肉も蘇る！食が細くなってきたら！少食でもちゃんと栄養がとれる食べ方」を世界一わかりやすく要約してみた【本要約】",
+        "url": "https://www.youtube.com/watch?v=Mn5jZtUH4DI",
+        "published": "2026-12-28T09:00:13+00:00",
+        "description": "▼Amazonの購入はこちら👉👉https://link.amazon/B0a5DYfqK ▼楽天の購入はこちら👉👉https://a.r10.to/T3fjCD ▼【目次】 0:00 ご挨拶・導入 1:31 本日のお品書き 1:5",
+        "channelName": "本要約チャンネル",
+        "genreId": "health",
+        "genreLabel": "健康知識",
+        "genreColor": "#34d399",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "xdIkzhHmQhk",
+        "title": "【箱根駅伝】原晋監督退任は聞いてた!?／総合優勝は復路がカギ？／早稲田の花田監督の性格から見る区間エントリー／國學院・中央の本気。青学より上？／青山学院の6区で消える3分差【2027超予測】",
+        "url": "https://www.youtube.com/watch?v=xdIkzhHmQhk",
+        "published": "2026-12-29T00:00:33+00:00",
+        "description": "収録日：12月14日 キャリア映像メディア「PIVOT CAREER」のチャンネルを新たに開設。キャリア市場の最新動向をはじめ、注目する業界・企業の分析、キャリア選びのヒントなどのコンテンツを配信していきます。http://www.yout",
+        "channelName": "PIVOT 公式チャンネル",
+        "genreId": "business",
+        "genreLabel": "ビジネス・教養",
+        "genreColor": "#38bdf8",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "zCOVB5kbnkA",
+        "title": "【世界のベストブック：AGI開発物語】安全AIオタクのアモデイ／カメレオン型アルトマン／二人はなぜ対立？／半導体を巡る競争／ハサビス評伝から見える思想／Google傘下に入った理由／金と権力に興味なし",
+        "url": "https://www.youtube.com/watch?v=zCOVB5kbnkA",
+        "published": "2026-12-28T22:00:09+00:00",
+        "description": "▼続きはこちら（12/30 8時 公開）：https://youtu.be/SiNr2TWqqiw キャリア映像メディア「PIVOT CAREER」のチャンネルを新たに開設。キャリア市場の最新動向をはじめ、注目する業界・企業の分析、キャリア",
+        "channelName": "PIVOT 公式チャンネル",
+        "genreId": "business",
+        "genreLabel": "ビジネス・教養",
+        "genreColor": "#38bdf8",
+        "durationSec": null,
+        "durationText": "時間不明"
+      }
+    ],
+    "scriptTurnCount": 9
+  },
+  {
     "dateKey": "2026-12-28",
     "dateStr": "2026/12/28(月)",
     "audioSrc": "audio/2026-12-28.mp3",
@@ -680,110 +785,5 @@
       }
     ],
     "scriptTurnCount": 8
-  },
-  {
-    "dateKey": "2026-12-21",
-    "dateStr": "2026/12/21(月)",
-    "audioSrc": "audio/2026-12-21.mp3",
-    "newsList": [
-      {
-        "source": "ITmedia AI+",
-        "title": "Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え",
-        "link": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
-        "summary": "Google DeepMindでAIの内部動作解明チームを率いてきたニール・ナンダ氏が退社を発表した。AIの高度化に安全性研究や推論過程の監視が追い付かなくなっていると指摘し、「AI版チェルノブイリ」を防ぐため業界全体の開発ペース減速を訴えた。今後はAIリスク評価の非営利組織METRに参加する。"
-      },
-      {
-        "source": "ITmedia AI+",
-        "title": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
-        "link": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
-        "summary": "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した。一方、社内研究用モデルは対象外とする。安全確保や開発ペース抑制を理由とするが、業界関係者や米政府側からは反競争的だとして集中化を懸念する批判が出ている。"
-      },
-      {
-        "source": "Publickey",
-        "title": "「State of Java Script 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？",
-        "link": "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
-        "summary": "JavaScriptに興味を持つ世界中のIT技術者約2627人が回答したアンケートの結果をまとめた「State of JavaScript 2026」が公開されました。"
-      },
-      {
-        "source": "Publickey",
-        "title": "IPA、年末年始の長期休暇期間におけるセキュリティ対策について「対応方針や手順をあらかじめ定めるよう準備を」、企業の経営者らに警鐘",
-        "link": "https://www.publickey1.jp/blog/26/ipa_2.html",
-        "summary": "経済産業省所管のIT政策実施機関であるIPA（独立行政法人 情報処理機構）は、年末年始の長期休暇における企業などのセキュリティ対策について、あらかじめ万全な準備をするように企業経営者らへの案内を発表しました。"
-      },
-      {
-        "source": "Zenn AIトピック",
-        "title": "ChatGPTとClaudeに互いの盲点を突かせる UC_AutoMaiL β版のブラインド検証",
-        "link": "https://zenn.dev/okamasaya/articles/diy-automl-beta-blind-validation",
-        "summary": "私は、機械学習モデルを比較し、評価値の不確かさや予測の誤差を記録するPythonパッケージ UC_AutoMaiL（旧DIY AutoML）を開発しています。 2026年12月20日にβ版 0.4.1b4 をPyPIで公開しました。公開前に実施した合成データ412ケースの正式判定はFAIL 0件・WARN 3件でした。"
-      }
-    ],
-    "videos": [
-      {
-        "videoId": "CMIESjcIzbI",
-        "title": "注目AIニュース21選～AI100体体制で10倍速＆エージェンティック企業へ、OpenAI「Skydive」、GPT＆Gemini映像会話、Claudeウィジェット",
-        "url": "https://www.youtube.com/watch?v=CMIESjcIzbI",
-        "published": "2026-12-20T06:00:16+00:00",
-        "description": "▼新刊：Claude 最強のAI自動化術 https://amzn.to/4eTUVG1 ▼新刊（10月発売）ひとりビジネスのためのAIエージェント活用術 https://link.amazon/B0cUYGSIe ▼新刊（10月発売）Ge",
-        "channelName": "いけともch",
-        "genreId": "ai",
-        "genreLabel": "AI活用・最新",
-        "genreColor": "#a78bfa",
-        "durationSec": null,
-        "durationText": "時間不明"
-      },
-      {
-        "videoId": "qkvzLzMpYII",
-        "title": "子どもの習い事って必要？英語教育は早い方がいいって本当？の答え",
-        "url": "https://www.youtube.com/watch?v=qkvzLzMpYII",
-        "published": "2025-03-31T11:56:13+00:00",
-        "description": "プロモーション：株式会社サンリオ 4月から本格的に動画更新することが決定したので、ぜひお楽しみに！！ 新年度から皆さんのお悩みに答えていきます！ 【今回の目次】 0:00 今日のテーマ発表 0:20 習い事って必要？ 2:29 英語教育につ",
-        "channelName": "てぃ先生",
-        "genreId": "parenting",
-        "genreLabel": "子育て",
-        "genreColor": "#fbbf24",
-        "durationSec": null,
-        "durationText": "時間不明"
-      },
-      {
-        "videoId": "OsCV5pn2lcY",
-        "title": "失恋を乗り越えるには、失恋を味わえ！【精神科医・樺沢紫苑】",
-        "url": "https://www.youtube.com/watch?v=OsCV5pn2lcY",
-        "published": "2026-12-20T11:00:13+00:00",
-        "description": "読者が選ぶビジネス書グランプリ２０２７。【イノベーション部門】『知性大全』に投票をお願いします。 https://business-book.jp 樺沢紫苑の新刊『知性大全 AI時代に不可欠な力』 https://www.amazon.co",
-        "channelName": "樺沢紫苑の樺チャンネル",
-        "genreId": "health",
-        "genreLabel": "健康知識",
-        "genreColor": "#34d399",
-        "durationSec": null,
-        "durationText": "時間不明"
-      },
-      {
-        "videoId": "AXEuwYqCr0Q",
-        "title": "【生配信】AIで犯罪も稼ぎ方も変わった #路地裏インデックス",
-        "url": "https://www.youtube.com/watch?v=AXEuwYqCr0Q",
-        "published": "2026-12-20T15:24:59+00:00",
-        "description": "番組のフル視聴（144分）はこちらから https://npx.me/s/ZdtgLvVR 10日間無料トライアル実施中 https://s.npx.me/ySXyEJt8 AIで、犯罪も稼ぎ方も変わった。 顔も声も偽装できる時代、どう身を",
-        "channelName": "NewsPicks",
-        "genreId": "business",
-        "genreLabel": "ビジネス・教養",
-        "genreColor": "#38bdf8",
-        "durationSec": null,
-        "durationText": "時間不明"
-      },
-      {
-        "videoId": "1wtUBaXi-Lc",
-        "title": "【衝撃】防災は「備えない」が正解？いつもの暮らしが命を守るフェーズフリー【NewsPicks／宇内梨沙／大東建託／防災グッズ／災害対策／賃貸／ぼ.く.ラボ／New Session】",
-        "url": "https://www.youtube.com/watch?v=1wtUBaXi-Lc",
-        "published": "2026-12-20T12:00:36+00:00",
-        "description": "【Sponsored by 大東建託】 ▼「いつもの暮らし」が防災になる賃貸住宅 https://bit.ly/3VRR4CY 「防災が大切だと分かっていても、なかなか行動に移せない」という方は少なくありません。 こうした課題を解決する新し",
-        "channelName": "NewsPicks",
-        "genreId": "business",
-        "genreLabel": "ビジネス・教養",
-        "genreColor": "#38bdf8",
-        "durationSec": null,
-        "durationText": "時間不明"
-      }
-    ],
-    "scriptTurnCount": 9
   }
 ]
