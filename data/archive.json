@@ -1,5 +1,110 @@
 [
   {
+    "dateKey": "2027-01-02",
+    "dateStr": "2027/01/02(土)",
+    "audioSrc": "audio/2027-01-02.mp3",
+    "newsList": [
+      {
+        "source": "ITmedia AI+",
+        "title": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+        "link": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html",
+        "summary": "生成AIやAIエージェントが急速に浸透する一方、実務上のさまざまな課題が噴出した2026年。テクノロジーに対する期待と懸念が交錯する中、2027年は何を目指すべきなのでしょうか。"
+      },
+      {
+        "source": "ITmedia AI+",
+        "title": "図解で分かる「AI変革」のギモン DXとの違い、情シス任せにしない推進体制――まとめてチェック",
+        "link": "https://www.itmedia.co.jp/business/articles/2701/01/news005.html",
+        "summary": "AI時代に叫ばれる「AI変革」は、DXとどう違うのでしょうか。情シスに頼らないAI推進体制をどう作ればよいのでしょうか。「AX」のギモンを解説します。"
+      },
+      {
+        "source": "Publickey",
+        "title": "2026年にPublickeyでよく読まれた記事はどれ？ 年間人気記事トップ10発表！",
+        "link": "https://www.publickey1.jp/blog/26/2026publickey_10.html",
+        "summary": "2026年もPublickeyをご愛読いただきましてありがとうございます。今年はみなさまにとってどんな一年だったでしょうか。"
+      },
+      {
+        "source": "Publickey",
+        "title": "国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所",
+        "link": "https://www.publickey1.jp/blog/26/ai3040.html",
+        "summary": "調査会社の矢野経済研究所は国内の生成AIおよびAIエージェントの利用実態に関する法人アンケート調査結果を発表しました。"
+      },
+      {
+        "source": "Zenn AIトピック",
+        "title": "AIエージェントの送金前に、注文の「100」と取引の「101」を照合する",
+        "link": "https://zenn.dev/rinku/articles/ai-agent-order-transaction-match",
+        "summary": "AIエージェントが送金を組み立てるとき、「実行できるか」に加えて確認したいのが、依頼された送金と同じかです。 たとえば注文額が100なのに、作られた取引は101。残高が十分で、送金上限が200なら、実行の検査と上限チェックを両方通る可能性があります。それでも、その注文を履行する取引としては不一致です。 この記事では、単純なERC-20送金を題材に、署名前の照合で何を比較するかを整理します。数値と判定はすべて説明用の合成例です。"
+      }
+    ],
+    "videos": [
+      {
+        "videoId": "oQ3EKnvL9f4",
+        "title": "2027年、AIで仕事はどうなる？AI社員からAI組織へ｜個人・小さな会社・大企業の変化を解説",
+        "url": "https://www.youtube.com/watch?v=oQ3EKnvL9f4",
+        "published": "2027-01-01T06:00:00+00:00",
+        "description": "2027年、AIで仕事はどうなる？キーワードは「AI社員からAI組織へ」。デジタルとフィジカルの仕事、個人・少人数の会社・大企業のそれぞれで何が変わり、何を手放し、何を離さないかを解説します。 ▼AI実践コミュニティ「フロンティアリーダーズ",
+        "channelName": "いけともch",
+        "genreId": "ai",
+        "genreLabel": "AI活用・最新",
+        "genreColor": "#a78bfa",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "qkvzLzMpYII",
+        "title": "子どもの習い事って必要？英語教育は早い方がいいって本当？の答え",
+        "url": "https://www.youtube.com/watch?v=qkvzLzMpYII",
+        "published": "2025-03-31T11:56:13+00:00",
+        "description": "プロモーション：株式会社サンリオ 4月から本格的に動画更新することが決定したので、ぜひお楽しみに！！ 新年度から皆さんのお悩みに答えていきます！ 【今回の目次】 0:00 今日のテーマ発表 0:20 習い事って必要？ 2:29 英語教育につ",
+        "channelName": "てぃ先生",
+        "genreId": "parenting",
+        "genreLabel": "子育て",
+        "genreColor": "#fbbf24",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "lD3QYtIe500",
+        "title": "【異常に幸せになる】「この３つ最優先で捨てた人、エグイ程幸せになれて、人生もう勝ったも同然です。しあわせさがし」を世界一わかりやすく要約してみた【本要約】",
+        "url": "https://www.youtube.com/watch?v=lD3QYtIe500",
+        "published": "2027-01-01T09:00:35+00:00",
+        "description": "▼Amazonの購入はこちら👉👉https://link.amazon/B05e66IDM ▼楽天の購入はこちら👉👉https://a.r10.to/hPn7La ▼【目次】 0:00 ご挨拶・導入 4:50 本日のお品書き 5:2",
+        "channelName": "本要約チャンネル",
+        "genreId": "health",
+        "genreLabel": "健康知識",
+        "genreColor": "#34d399",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "4tvT-qbfqVY",
+        "title": "ネットバンキングは消える？/AIがオレオレ詐欺の電話をかけてくる日/個人情報はもう守れない？（ひろゆき 安野貴博 ベテランち たむらかえ 辻知希）#路地裏インデックス",
+        "url": "https://www.youtube.com/watch?v=4tvT-qbfqVY",
+        "published": "2027-01-01T13:00:39+00:00",
+        "description": "番組のフル視聴（144分）はこちらから https://npx.me/s/Bt7JBsa6 10日間無料トライアル実施中 https://s.npx.me/ySXyEJt8 AIで、犯罪も稼ぎ方も変わった。 顔も声も偽装できる時代、どう身を",
+        "channelName": "NewsPicks",
+        "genreId": "business",
+        "genreLabel": "ビジネス・教養",
+        "genreColor": "#38bdf8",
+        "durationSec": null,
+        "durationText": "時間不明"
+      },
+      {
+        "videoId": "LxjXZlHfa0E",
+        "title": "【ひろゆきvs岩佐真悠子】芸能界を引退し介護職へ…なぜ？元ミスマガジンが語る転身の理由と介護現場の現実とは？【ReHacQvs乙武洋匡】",
+        "url": "https://www.youtube.com/watch?v=LxjXZlHfa0E",
+        "published": "2027-01-01T12:30:08+00:00",
+        "description": "新たな視点で経済・社会を見つめ直すビジネス動画メディア「ReHacQ」！ 「ReHacQs」は、日本や世界の根本的な問題に新しい視点を提供し、再定義する雑談番組です。 今回は、2020年に芸能界を引退し介護職に就いた岩佐真悠子さん、乙武洋匡",
+        "channelName": "ReHacQ−リハック−",
+        "genreId": "business",
+        "genreLabel": "ビジネス・教養",
+        "genreColor": "#38bdf8",
+        "durationSec": null,
+        "durationText": "時間不明"
+      }
+    ],
+    "scriptTurnCount": 9
+  },
+  {
     "dateKey": "2027-01-01",
     "dateStr": "2027/01/01(金)",
     "audioSrc": "audio/2027-01-01.mp3",
@@ -672,124 +777,6 @@
         "published": "2026-12-25T12:00:38+00:00",
         "description": "【Sponsored by コスモバンク株式会社】 詳しくはこちら https://bit.ly/4ubukdO 宅建業者は全国で約13万社と、コンビニの数を上回る。 一方で、購入後の不具合や退去時の原状回復などをめぐる不動産トラブルの相談",
         "channelName": "NewsPicks",
-        "genreId": "business",
-        "genreLabel": "ビジネス・教養",
-        "genreColor": "#38bdf8",
-        "durationSec": null,
-        "durationText": "時間不明"
-      }
-    ],
-    "scriptTurnCount": 9
-  },
-  {
-    "dateKey": "2026-12-25",
-    "dateStr": "2026/12/25(金)",
-    "audioSrc": "audio/2026-12-25.mp3",
-    "newsList": [
-      {
-        "source": "ITmedia AI+",
-        "title": "確定申告の準備や旅行も「Muse」におまかせ？ 新たに7社と連携するMeta、日本市場に攻勢",
-        "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004346/",
-        "summary": "日本での提供開始から2カ月、Metaの「Muse」はApp Storeの無料ランキングで首位をほぼ守り続けている。利用者は何を任せ、次にどのサービスとつながるのか。日本法人代表は説明会で、新たに加わる国内7社や仕事での利用の広がり、モデルから自社で手掛ける考えを語った。一方で、説明会では触れられなかった新機能もある。"
-      },
-      {
-        "source": "ITmedia AI+",
-        "title": "ルネサスがアトムとヒューマノイド向け半導体を開発へ、半導体工場での活用も",
-        "link": "https://monoist.itmedia.co.jp/mn/articles/2612/24/news082.html",
-        "summary": "ヒューマノイド開発スタートアップのアトムとルネサス エレクトロニクスは、ヒューマノイド向け半導体の開発と、半導体製造現場でのヒューマノイド活用に向けた協業に関する基本合意書を締結したと発表した。"
-      },
-      {
-        "source": "Publickey",
-        "title": "2026年にPublickeyでよく読まれた記事はどれ？ 年間人気記事トップ10発表！",
-        "link": "https://www.publickey1.jp/blog/26/2026publickey_10.html",
-        "summary": "2026年もPublickeyをご愛読いただきましてありがとうございます。今年はみなさまにとってどんな一年だったでしょうか。"
-      },
-      {
-        "source": "Publickey",
-        "title": "国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所",
-        "link": "https://www.publickey1.jp/blog/26/ai3040.html",
-        "summary": "調査会社の矢野経済研究所は国内の生成AIおよびAIエージェントの利用実態に関する法人アンケート調査結果を発表しました。"
-      },
-      {
-        "source": "Zenn AIトピック",
-        "title": "AIに注文の下書きをさせて、ボタンは自分で押す：Orusでスマホのパープ取引",
-        "link": "https://zenn.dev/faraoteam/articles/7fffef3059a0cb",
-        "summary": "スマホで注文を入れるとき、ミスはだいたい入力で起きます。サイズを一桁間違える、ロングとショートを逆にする、損切りを入れ忘れる。 そこで「注文の入力はAIに任せて、最後の承認だけ自分でやる」というやり方を試す価値があります。Faraoに内蔵されているAI「Orus」は、まさにこの流れで動きます。 普通の言葉で頼む。 たとえば「ゴールドを小さめにロング、損切りは今日の安値の下」。 Orusが注文の下書きを作る。"
-      }
-    ],
-    "videos": [
-      {
-        "videoId": "iXeLaPiSIr0",
-        "title": "中国の最先端フィジカルAIがすごすぎた！人型Unitree・リハビリFourier・マッサージFlexiv・縫製JACK・ByteDance展示会へ｜値段から操縦まで企業で使えるロボットとは？【前編】",
-        "url": "https://www.youtube.com/watch?v=iXeLaPiSIr0",
-        "published": "2026-12-23T14:04:50+00:00",
-        "description": "人手不足でロボットの導入を考えている会社の方へ。会社で使えるのはどれかを確かめに、上海・杭州・北京のロボットの現場を6か所まわってきました。 人型ロボットと四足ロボットは北京の店で値札まで確認。布を1枚だけめくる縫うロボット、力加減が得意な",
-        "channelName": "チャエン【AI研究所】",
-        "genreId": "ai",
-        "genreLabel": "AI活用・最新",
-        "genreColor": "#a78bfa",
-        "durationSec": null,
-        "durationText": "時間不明"
-      },
-      {
-        "videoId": "ZRrrjXXSO6M",
-        "title": "【速報】Claude最新モデルOpus 5.6が公開。GPT-6.3を本当に抜き返したのか？Gemini 4・Opus 5.5と4モデルを同じ依頼で比較。Claude Codeの本質と使い方も",
-        "url": "https://www.youtube.com/watch?v=ZRrrjXXSO6M",
-        "published": "2026-12-22T14:10:53+00:00",
-        "description": "AnthropicがClaudeの最新モデル「Opus 5.6」を公開しました。GPT-6.3をもう抜き返したのか、数字と実物の両方で確かめます。 GPT-6.3 Astra・Gemini 4 Neon・Opus 5.5にも同じ依頼を出して",
-        "channelName": "チャエン【AI研究所】",
-        "genreId": "ai",
-        "genreLabel": "AI活用・最新",
-        "genreColor": "#a78bfa",
-        "durationSec": null,
-        "durationText": "時間不明"
-      },
-      {
-        "videoId": "qkvzLzMpYII",
-        "title": "子どもの習い事って必要？英語教育は早い方がいいって本当？の答え",
-        "url": "https://www.youtube.com/watch?v=qkvzLzMpYII",
-        "published": "2025-03-31T11:56:13+00:00",
-        "description": "プロモーション：株式会社サンリオ 4月から本格的に動画更新することが決定したので、ぜひお楽しみに！！ 新年度から皆さんのお悩みに答えていきます！ 【今回の目次】 0:00 今日のテーマ発表 0:20 習い事って必要？ 2:29 英語教育につ",
-        "channelName": "てぃ先生",
-        "genreId": "parenting",
-        "genreLabel": "子育て",
-        "genreColor": "#fbbf24",
-        "durationSec": null,
-        "durationText": "時間不明"
-      },
-      {
-        "videoId": "8zSaFG87LZs",
-        "title": "【エグイほど頭が鍛えられる】「この4つひたすら書き続ければ、頭の中がスッキリ整理され、猛烈に頭が良くなる手で書くこと。そのすごい力。世界中の科学で証明されている「ジャーナリング」の奇跡」【本要約】",
-        "url": "https://www.youtube.com/watch?v=8zSaFG87LZs",
-        "published": "2026-12-24T09:00:37+00:00",
-        "description": "▼Amazonの購入はこちら👉👉https://link.amazon/B0fNIKTcq ▼楽天の購入はこちら👉👉https://a.r10.to/hPdmfJ ▼【目次】 0:00 ご挨拶・導入 3:01 本日のお品書き 3:2",
-        "channelName": "本要約チャンネル",
-        "genreId": "health",
-        "genreLabel": "健康知識",
-        "genreColor": "#34d399",
-        "durationSec": null,
-        "durationText": "時間不明"
-      },
-      {
-        "videoId": "9p7qxiTCVmI",
-        "title": "【まったり生配信】クリスマスイブにぼっちで緊急生配信！？【高橋弘樹】",
-        "url": "https://www.youtube.com/watch?v=9p7qxiTCVmI",
-        "published": "2026-12-24T17:14:44+00:00",
-        "description": "新たな視点で経済・社会を見つめ直すビジネス動画メディア「ReHacQ」！ まったりクリぼっち生配信いたします。 出演者：高橋弘樹 お問い合わせはこちら mail@to-na-ri.jp ●ReHacQアプリ 登録お願いします！ ＜無料会員登",
-        "channelName": "ReHacQ−リハック−",
-        "genreId": "business",
-        "genreLabel": "ビジネス・教養",
-        "genreColor": "#38bdf8",
-        "durationSec": null,
-        "durationText": "時間不明"
-      },
-      {
-        "videoId": "Iux9zJ7YOjg",
-        "title": "【米国の新たな半導体規制 日本への影響】先端半導体規制5法案が統合可決／エヌビディア疑惑の裏側／トランプ大統領の本音／同盟国への域外適用リスク／売上3割の日本企業に打撃／AI投資バブル崩壊の懸念",
-        "url": "https://www.youtube.com/watch?v=Iux9zJ7YOjg",
-        "published": "2026-12-24T15:39:28+00:00",
-        "description": "24日12:00〜の生配信のテーマは「米国の半導体新規制 日本への影響 」。 米連邦議会が対中半導体輸出規制を強化する包括法案を全会一致で可決した。日本企業に迫る圧力とは何か？ 丸紅経済研究所の今村卓社長に伺いました。 ＜ゲスト＞ 今村卓｜",
-        "channelName": "PIVOT 公式チャンネル",
         "genreId": "business",
         "genreLabel": "ビジネス・教養",
         "genreColor": "#38bdf8",
